@@ -1,0 +1,744 @@
+{
+  "questions": [
+    {
+      "id": "Q0001",
+      "category": "romcom_90s_00s",
+      "type": "multiple_choice",
+      "question": "Kuri aktorė atliko pagrindinį Vivian vaidmenį filme „Graži moteris“ (Pretty Woman, 1990)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meg Ryan",
+          "isCorrect": false,
+          "explanation": "Meg Ryan garsėja filmais „Nemiegantis Sietle“ ir „Jums laiškas“, bet „Gražioje moteryje“ nevaidino."
+        },
+        {
+          "id": "B",
+          "text": "Julia Roberts",
+          "isCorrect": true,
+          "explanation": "Julia Roberts suvaidino Vivian Ward ir už šį vaidmenį buvo nominuota „Oskarui“ – vaidmuo ją pavertė žvaigžde."
+        },
+        {
+          "id": "C",
+          "text": "Sandra Bullock",
+          "isCorrect": false,
+          "explanation": "Sandra Bullock išgarsėjo vėliau tokiais filmais kaip „Kol tu miegojai“ (1995), bet „Gražioje moteryje“ nevaidino."
+        },
+        {
+          "id": "D",
+          "text": "Cameron Diaz",
+          "isCorrect": false,
+          "explanation": "Cameron Diaz debiutavo 1994 m. filme „Kaukė“, todėl 1990 m. „Gražioje moteryje“ vaidinti negalėjo."
+        }
+      ]
+    },
+    {
+      "id": "Q0002",
+      "category": "romcom_90s_00s",
+      "type": "multiple_choice",
+      "question": "Kokį verslą filme „Noting Hilas“ (Notting Hill, 1999) turi Hugh Granto personažas Williamas Thackeris?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kelionių knygų knygyną",
+          "isCorrect": true,
+          "explanation": "Williamas Thackeris Noting Hilo rajone turi nedidelį kelionių knygų knygyną, į kurį užsuka garsi aktorė Anna Scott."
+        },
+        {
+          "id": "B",
+          "text": "Kavinę",
+          "isCorrect": false,
+          "explanation": "Personažas valdo ne kavinę, o knygyną – būtent ten įvyksta pirmasis herojų susitikimas."
+        },
+        {
+          "id": "C",
+          "text": "Gėlių parduotuvę",
+          "isCorrect": false,
+          "explanation": "Gėlių parduotuvė filme nefigūruoja – Williamas yra knygyno savininkas."
+        },
+        {
+          "id": "D",
+          "text": "Meno galeriją",
+          "isCorrect": false,
+          "explanation": "Meno galerijos personažas neturi – jo verslas yra kelionių knygų knygynas."
+        }
+      ]
+    },
+    {
+      "id": "Q0003",
+      "category": "romcom_90s_00s",
+      "type": "true_false",
+      "question": "Filme „Jums laiškas“ (You've Got Mail, 1998) Tomo Hankso ir Meg Ryan personažai, nežinodami vienas kito tikrosios tapatybės, susirašinėja elektroniniu paštu.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisingai – Joe Fox ir Kathleen Kelly anonimiškai susirašinėja internetu, nors realiame gyvenime yra verslo konkurentai knygų prekyboje."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Teiginys teisingas – anoniminis susirašinėjimas el. paštu yra pagrindinė filmo siužeto ašis."
+        }
+      ]
+    },
+    {
+      "id": "Q0004",
+      "category": "romcom_90s_00s",
+      "type": "multiple_choice",
+      "question": "Kurio Williamo Shakespeare'o kūrinio motyvais sukurtas filmas „10 priežasčių mano neapykantai“ (10 Things I Hate About You, 1999)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "„Romeo ir Džuljeta“",
+          "isCorrect": false,
+          "explanation": "„Romeo ir Džuljetos“ motyvais 1996 m. sukurtas Bazo Luhrmanno filmas su Leonardo DiCaprio, o ne ši komedija."
+        },
+        {
+          "id": "B",
+          "text": "„Užsispyrėlės sutramdymas“",
+          "isCorrect": true,
+          "explanation": "Filmas yra moderni „Užsispyrėlės sutramdymo“ (The Taming of the Shrew) adaptacija, perkelta į amerikietišką vidurinę mokyklą."
+        },
+        {
+          "id": "C",
+          "text": "„Vasarvidžio nakties sapnas“",
+          "isCorrect": false,
+          "explanation": "„Vasarvidžio nakties sapnas“ nėra šio filmo pagrindas – filmas paremtas „Užsispyrėlės sutramdymu“."
+        },
+        {
+          "id": "D",
+          "text": "„Dvyliktoji naktis“",
+          "isCorrect": false,
+          "explanation": "„Dvyliktosios nakties“ motyvais sukurta komedija „Ji – vyras“ (She's the Man, 2006), o ne šis filmas."
+        }
+      ]
+    },
+    {
+      "id": "Q0005",
+      "category": "romcom_90s_00s",
+      "type": "odd_one_out",
+      "question": "Kuriame iš šių romantinių komedijų filmų pagrindinio vaidmens NEATLIKO Meg Ryan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "„Nemiegantis Sietle“ (Sleepless in Seattle, 1993)",
+          "isCorrect": false,
+          "explanation": "Meg Ryan vaidino Annie Reed šiame Noros Ephron filme kartu su Tomu Hanksu."
+        },
+        {
+          "id": "B",
+          "text": "„Jums laiškas“ (You've Got Mail, 1998)",
+          "isCorrect": false,
+          "explanation": "Meg Ryan vaidino Kathleen Kelly – tai dar vienas jos duetas su Tomu Hanksu."
+        },
+        {
+          "id": "C",
+          "text": "„Mano geriausio draugo vestuvės“ (My Best Friend's Wedding, 1997)",
+          "isCorrect": true,
+          "explanation": "Šiame filme pagrindinį vaidmenį atliko Julia Roberts, o ne Meg Ryan."
+        },
+        {
+          "id": "D",
+          "text": "„Kai Haris sutiko Salę“ (When Harry Met Sally..., 1989/90-ųjų klasika)",
+          "isCorrect": false,
+          "explanation": "Meg Ryan vaidino Salę – tai vienas garsiausių jos vaidmenų, įtvirtinęs ją kaip romantinių komedijų žvaigždę."
+        }
+      ]
+    },
+    {
+      "id": "Q0006",
+      "category": "romcom_90s_00s",
+      "type": "multiple_choice",
+      "question": "Kuri aktorė suvaidino Bridžitą filme „Bridžitos Džouns dienoraštis“ (Bridget Jones's Diary, 2001)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kate Winslet",
+          "isCorrect": false,
+          "explanation": "Kate Winslet šio vaidmens neatliko – Bridžitą suvaidino Renée Zellweger."
+        },
+        {
+          "id": "B",
+          "text": "Renée Zellweger",
+          "isCorrect": true,
+          "explanation": "Amerikietė Renée Zellweger suvaidino britę Bridžitą Džouns ir už vaidmenį buvo nominuota „Oskarui“."
+        },
+        {
+          "id": "C",
+          "text": "Emma Thompson",
+          "isCorrect": false,
+          "explanation": "Emma Thompson pagrindinio Bridžitos vaidmens neatliko (ji pasirodė tik vėlesnėje serijos dalyje kaip gydytoja)."
+        },
+        {
+          "id": "D",
+          "text": "Keira Knightley",
+          "isCorrect": false,
+          "explanation": "Keira Knightley vaidino filme „Tegyvuoja meilė“ (Love Actually), bet ne Bridžitą Džouns."
+        }
+      ]
+    },
+    {
+      "id": "Q0007",
+      "category": "romcom_90s_00s",
+      "type": "multiple_choice",
+      "question": "Filme „Kaip prarasti vaikiną per 10 dienų“ (How to Lose a Guy in 10 Days, 2003) pagrindinius vaidmenis atliko:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kate Hudson ir Matthew McConaughey",
+          "isCorrect": true,
+          "explanation": "Kate Hudson vaidino žurnalistę Andie, o Matthew McConaughey – reklamos specialistą Beną; abu herojai slapta lažinasi dėl vienas kito."
+        },
+        {
+          "id": "B",
+          "text": "Julia Roberts ir Richard Gere",
+          "isCorrect": false,
+          "explanation": "Šis duetas vaidino filmuose „Graži moteris“ ir „Pabėgusi nuotaka“, bet ne šiame filme."
+        },
+        {
+          "id": "C",
+          "text": "Sandra Bullock ir Hugh Grant",
+          "isCorrect": false,
+          "explanation": "Šis duetas vaidino filme „Dvi savaitės įsimylėti“ (Two Weeks Notice, 2002), o ne šiame filme."
+        },
+        {
+          "id": "D",
+          "text": "Drew Barrymore ir Adam Sandler",
+          "isCorrect": false,
+          "explanation": "Drew Barrymore ir Adam Sandler vaidino filmuose „Vestuvių dainininkas“ ir „50 pirmų pasimatymų“, bet ne šiame."
+        }
+      ]
+    },
+    {
+      "id": "Q0008",
+      "category": "romcom_90s_00s",
+      "type": "true_false",
+      "question": "Filme „50 pirmų pasimatymų“ (50 First Dates, 2004) Drew Barrymore personažė Lucy dėl traumos kasdien pamiršta praėjusios dienos įvykius.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisingai – po avarijos Lucy turi atminties sutrikimą, todėl Adamo Sandlerio personažas Henry turi kasdien iš naujo ją sužavėti."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Teiginys teisingas – kasdien atsinaujinantis atminties praradimas yra pagrindinė filmo siužeto prielaida."
+        }
+      ]
+    },
+    {
+      "id": "Q0009",
+      "category": "romcom_90s_00s",
+      "type": "multiple_choice",
+      "question": "Kokia yra Willo Smitho personažo profesija filme „Supiršti negalima išskirti“ (Hitch, 2005)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasimatymų konsultantas, padedantis vyrams užkariauti moterų širdis",
+          "isCorrect": true,
+          "explanation": "Alexas „Hitchas“ Hitchensas yra legendinis pasimatymų konsultantas, mokantis nedrąsius vyrus, kaip sužavėti moteris."
+        },
+        {
+          "id": "B",
+          "text": "Vestuvių planuotojas",
+          "isCorrect": false,
+          "explanation": "Vestuvių planuotojos tema susijusi su filmu „Vestuvių planuotoja“ (The Wedding Planner, 2001) su Jennifer Lopez."
+        },
+        {
+          "id": "C",
+          "text": "Žurnalistas",
+          "isCorrect": false,
+          "explanation": "Žurnalistė filme yra Saros (Eva Mendes) profesija – ji rašo apkalbų skiltį, o Hitchas yra pasimatymų konsultantas."
+        },
+        {
+          "id": "D",
+          "text": "Advokatas",
+          "isCorrect": false,
+          "explanation": "Hitchas nėra teisininkas – jo darbas yra padėti vyrams pasimatymų srityje."
+        }
+      ]
+    },
+    {
+      "id": "Q0010",
+      "category": "romcom_90s_00s",
+      "type": "odd_one_out",
+      "question": "Kuris iš šių romantinių komedijų filmų buvo išleistas NE dešimtajame dešimtmetyje (1990-aisiais)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "„Visiška beprotybė“ (Clueless, 1995)",
+          "isCorrect": false,
+          "explanation": "„Clueless“ pasirodė 1995 m., taigi priklauso 1990-ųjų dešimtmečiui."
+        },
+        {
+          "id": "B",
+          "text": "„Mano geriausio draugo vestuvės“ (1997)",
+          "isCorrect": false,
+          "explanation": "Šis filmas pasirodė 1997 m., taigi priklauso 1990-ųjų dešimtmečiui."
+        },
+        {
+          "id": "C",
+          "text": "„Tegyvuoja meilė“ (Love Actually, 2003)",
+          "isCorrect": true,
+          "explanation": "„Love Actually“ pasirodė 2003 m., todėl priklauso 2000-ųjų, o ne 1990-ųjų dešimtmečiui."
+        },
+        {
+          "id": "D",
+          "text": "„Kai kas nors įsimyli Merę“ (There's Something About Mary, 1998)",
+          "isCorrect": false,
+          "explanation": "Šis filmas pasirodė 1998 m., taigi priklauso 1990-ųjų dešimtmečiui."
+        }
+      ]
+    },
+    {
+      "id": "Q0011",
+      "category": "romcom_90s_00s",
+      "type": "multiple_choice",
+      "question": "Kuris aktorius atliko pagrindinį Charleso vaidmenį filme „Keturios vestuvės ir vienerios laidotuvės“ (Four Weddings and a Funeral, 1994)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Colin Firth",
+          "isCorrect": false,
+          "explanation": "Colin Firth garsėja Marko Darcy vaidmeniu „Bridžitos Džouns dienoraštyje“, bet šiame filme pagrindinio vaidmens neatliko."
+        },
+        {
+          "id": "B",
+          "text": "Hugh Grant",
+          "isCorrect": true,
+          "explanation": "Hugh Grant suvaidino Charlesą – šis vaidmuo jį pavertė tarptautine žvaigžde ir pelnė „Auksinį gaublį“."
+        },
+        {
+          "id": "C",
+          "text": "Tom Hanks",
+          "isCorrect": false,
+          "explanation": "Tom Hanks šiame britų filme nevaidino – jis tuo metu vaidino „Nemiegančiame Sietle“ ir „Forreste Gumpe“."
+        },
+        {
+          "id": "D",
+          "text": "Richard Gere",
+          "isCorrect": false,
+          "explanation": "Richard Gere garsėja „Gražia moterimi“ ir „Pabėgusia nuotaka“, bet šiame filme nevaidino."
+        }
+      ]
+    },
+    {
+      "id": "Q0012",
+      "category": "romcom_90s_00s",
+      "type": "true_false",
+      "question": "Filmas „Pabėgusi nuotaka“ (Runaway Bride, 1999) vėl suvienijo „Gražios moters“ žvaigždes Julią Roberts ir Richardą Gere'ą.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisingai – praėjus beveik dešimtmečiui po „Gražios moters“ (1990), Roberts ir Gere'as vėl suvaidino kartu, taip pat režisuojant Garry Marshallui."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Teiginys teisingas – abu aktoriai ir režisierius Garry Marshallas vėl susitiko būtent „Pabėgusioje nuotakoje“."
+        }
+      ]
+    },
+    {
+      "id": "Q0013",
+      "category": "romcom_90s_00s",
+      "type": "multiple_choice",
+      "question": "Kurio Jane Austen romano motyvais sukurta komedija „Visiška beprotybė“ (Clueless, 1995)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "„Puikybė ir prietarai“",
+          "isCorrect": false,
+          "explanation": "„Puikybė ir prietarai“ įkvėpė „Bridžitos Džouns dienoraštį“, bet ne „Clueless“."
+        },
+        {
+          "id": "B",
+          "text": "„Ema“",
+          "isCorrect": true,
+          "explanation": "„Clueless“ yra moderni „Emos“ adaptacija – Cher Horowitz, kaip ir Ema, mėgsta piršliauti aplinkiniams, nepastebėdama savo pačios jausmų."
+        },
+        {
+          "id": "C",
+          "text": "„Jausmai ir protas“",
+          "isCorrect": false,
+          "explanation": "„Jausmai ir protas“ 1995 m. buvo ekranizuotas Ango Lee kaip kostiuminė drama, o ne kaip „Clueless“ pagrindas."
+        },
+        {
+          "id": "D",
+          "text": "„Įtikinėjimas“",
+          "isCorrect": false,
+          "explanation": "„Įtikinėjimas“ nėra „Clueless“ pagrindas – filmas paremtas romanu „Ema“."
+        }
+      ]
+    },
+    {
+      "id": "Q0014",
+      "category": "romcom_90s_00s",
+      "type": "multiple_choice",
+      "question": "Filme „Iš 13 į 30“ (13 Going on 30, 2004) Jennifer Garner personažė Jenna po gimtadienio noro pabunda:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trisdešimtmetė suaugusi moteris, dirbanti žurnalo redakcijoje",
+          "isCorrect": true,
+          "explanation": "Trylikametė Jenna pabunda kaip 30-metė sėkminga žurnalo redaktorė – tai pagrindinė filmo fantastinė prielaida."
+        },
+        {
+          "id": "B",
+          "text": "Vėl paauglė praeityje",
+          "isCorrect": false,
+          "explanation": "Siužetas juda priešinga kryptimi – iš paauglystės į suaugusiojo gyvenimą, o ne atgal."
+        },
+        {
+          "id": "C",
+          "text": "Garsi kino aktorė",
+          "isCorrect": false,
+          "explanation": "Jenna tampa ne aktore, o mados žurnalo redaktore."
+        },
+        {
+          "id": "D",
+          "text": "Kitame mieste be atminties",
+          "isCorrect": false,
+          "explanation": "Atminties praradimo tema būdinga „50 pirmų pasimatymų“, o čia Jenna tiesiog peršoka į 30-ies metų amžių."
+        }
+      ]
+    },
+    {
+      "id": "Q0015",
+      "category": "romcom_90s_00s",
+      "type": "odd_one_out",
+      "question": "Kuris iš šių filmų NĖRA susijęs su scenaristu ir režisieriumi Richardu Curtisu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "„Noting Hilas“ (Notting Hill, 1999)",
+          "isCorrect": false,
+          "explanation": "Richard Curtis parašė „Noting Hilo“ scenarijų."
+        },
+        {
+          "id": "B",
+          "text": "„Tegyvuoja meilė“ (Love Actually, 2003)",
+          "isCorrect": false,
+          "explanation": "„Love Actually“ yra Richardo Curtiso režisūrinis debiutas – jis parašė scenarijų ir režisavo."
+        },
+        {
+          "id": "C",
+          "text": "„Keturios vestuvės ir vienerios laidotuvės“ (1994)",
+          "isCorrect": false,
+          "explanation": "Richard Curtis parašė šio filmo scenarijų – tai vienas garsiausių jo darbų."
+        },
+        {
+          "id": "D",
+          "text": "„Nemiegantis Sietle“ (Sleepless in Seattle, 1993)",
+          "isCorrect": true,
+          "explanation": "„Nemiegantis Sietle“ yra amerikiečių režisierės Noros Ephron, o ne brito Richardo Curtiso filmas."
+        }
+      ]
+    },
+    {
+      "id": "Q0016",
+      "category": "romcom_90s_00s",
+      "type": "multiple_choice",
+      "question": "Kas suvaidino pagrindinius vaidmenis 1990 m. romantinėje komedijoje „Graži moteris\" („Pretty Woman\")?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Julia Roberts ir Richard Gere",
+          "isCorrect": true,
+          "explanation": "Teisinga. Julia Roberts suvaidino Vivian, o Richard Gere – verslininką Edwardą; šis vaidmuo Robertsai pelnė pasaulinę šlovę ir „Oskaro\" nominaciją."
+        },
+        {
+          "id": "B",
+          "text": "Meg Ryan ir Tom Hanks",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Meg Ryan ir Tom Hanks – kito garsaus dueto pora, vaidinusi filmuose „Nemiegantys Sietle\" ir „Jums laiškas\"."
+        },
+        {
+          "id": "C",
+          "text": "Sandra Bullock ir Hugh Grant",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Sandra Bullock ir Hugh Grant kartu vaidino 2002 m. filme „Dvi savaitės įsimylėti\", bet ne „Gražioje moteryje\"."
+        },
+        {
+          "id": "D",
+          "text": "Cameron Diaz ir Ben Stiller",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Cameron Diaz ir Ben Stiller vaidino 1998 m. komedijoje „Kai trūksta Merės\", o ne „Gražioje moteryje\"."
+        }
+      ]
+    },
+    {
+      "id": "Q0017",
+      "category": "romcom_90s_00s",
+      "type": "multiple_choice",
+      "question": "Kokia profesija filme „Notingo kalva\" („Notting Hill\", 1999) užsiima Hugh Granto personažas Williamas Thackeris?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jis yra žurnalistas",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Williamas tik apsimeta žurnalistu vienoje filmo scenoje, kad patektų į interviu su Anna – iš tikrųjų tai ne jo profesija."
+        },
+        {
+          "id": "B",
+          "text": "Jis turi kelionių knygų knygyną",
+          "isCorrect": true,
+          "explanation": "Teisinga. Williamas Thackeris yra kuklaus kelionių knygų knygyno Notingo kalvos rajone Londone savininkas, į kurį netikėtai užsuka Hollywoodo žvaigždė Anna Scott (Julia Roberts)."
+        },
+        {
+          "id": "C",
+          "text": "Jis yra viešbučio administratorius",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Williamas dirba ne viešbutyje – jo gyvenimas sukasi apie knygyną ir namus su keistuoliu kambarioku Spike'u."
+        },
+        {
+          "id": "D",
+          "text": "Jis yra kino režisierius",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Su kino pasauliu susijusi ne Williamo, o Annos Scott – garsios aktorės – profesija."
+        }
+      ]
+    },
+    {
+      "id": "Q0018",
+      "category": "romcom_90s_00s",
+      "type": "true_false",
+      "question": "Romantinę komediją „Nemiegantys Sietle\" („Sleepless in Seattle\", 1993) režisavo Nora Ephron.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisinga. Nora Ephron režisavo ir buvo viena scenarijaus autorių; vėliau ji su tais pačiais aktoriais Tomu Hanksu ir Meg Ryan sukūrė ir „Jums laiškas\" (1998)."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Filmą tikrai režisavo Nora Ephron – viena žymiausių romantinių komedijų kūrėjų, taip pat parašiusi „Kai Haris sutiko Salę\" scenarijų."
+        }
+      ]
+    },
+    {
+      "id": "Q0019",
+      "category": "romcom_90s_00s",
+      "type": "multiple_choice",
+      "question": "Kurio Williamo Shakespeare'o kūrinio motyvais sukurta 1999 m. paauglių romantinė komedija „10 priežasčių mano neapykantai\" („10 Things I Hate About You\")?",
+      "options": [
+        {
+          "id": "A",
+          "text": "„Romeo ir Džuljeta\"",
+          "isCorrect": false,
+          "explanation": "Neteisinga. „Romeo ir Džuljetos\" motyvais 1996 m. sukurtas Bazo Luhrmanno filmas su Leonardo DiCaprio, bet ne ši komedija."
+        },
+        {
+          "id": "B",
+          "text": "„Užsispyrėlės sutramdymas\"",
+          "isCorrect": true,
+          "explanation": "Teisinga. Filmas yra šiuolaikinė „Užsispyrėlės sutramdymo\" adaptacija, perkelta į amerikietišką mokyklą; pagrindinius vaidmenis atliko Julia Stiles ir Heath Ledger."
+        },
+        {
+          "id": "C",
+          "text": "„Dvyliktoji naktis\"",
+          "isCorrect": false,
+          "explanation": "Neteisinga. „Dvyliktosios nakties\" motyvais sukurta kita paauglių komedija – „Ji – vaikinas\" (2006) su Amanda Bynes."
+        },
+        {
+          "id": "D",
+          "text": "„Vasarvidžio nakties sapnas\"",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Šis Shakespeare'o kūrinys nebuvo „10 priežasčių mano neapykantai\" pagrindas – filmas remiasi „Užsispyrėlės sutramdymu\"."
+        }
+      ]
+    },
+    {
+      "id": "Q0020",
+      "category": "romcom_90s_00s",
+      "type": "multiple_choice",
+      "question": "Kuri aktorė suvaidino Bridžitą Džouns filme „Bridžitos Džouns dienoraštis\" („Bridget Jones's Diary\", 2001)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kate Winslet",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Kate Winslet tuo metu garsėjo dramomis, tokiomis kaip „Titanikas\", bet Bridžitos ji nevaidino."
+        },
+        {
+          "id": "B",
+          "text": "Renée Zellweger",
+          "isCorrect": true,
+          "explanation": "Teisinga. Amerikietė Renée Zellweger suvaidino britę Bridžitą Džouns ir už šį vaidmenį buvo nominuota „Oskarui\"; filme taip pat vaidino Colin Firth ir Hugh Grant."
+        },
+        {
+          "id": "C",
+          "text": "Cameron Diaz",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Cameron Diaz vaidino kitose to laikotarpio komedijose, pvz., „Kai trūksta Merės\", bet ne Bridžitos Džouns vaidmenį."
+        },
+        {
+          "id": "D",
+          "text": "Catherine Zeta-Jones",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Catherine Zeta-Jones šio vaidmens neatliko – Bridžitą įkūnijo Renée Zellweger."
+        }
+      ]
+    },
+    {
+      "id": "Q0021",
+      "category": "romcom_90s_00s",
+      "type": "odd_one_out",
+      "question": "Kuriame iš šių romantinių filmų NEVAIDINO Julia Roberts?",
+      "options": [
+        {
+          "id": "A",
+          "text": "„Graži moteris\" („Pretty Woman\", 1990)",
+          "isCorrect": false,
+          "explanation": "Vaidino. Julia Roberts atliko pagrindinį Vivian vaidmenį – tai jos proveržio vaidmuo."
+        },
+        {
+          "id": "B",
+          "text": "„Pabėgusi nuotaka\" („Runaway Bride\", 1999)",
+          "isCorrect": false,
+          "explanation": "Vaidino. Čia Julia Roberts vėl susitiko ekrane su Richardu Gere'u kaip nuolat iš vestuvių bėganti Maggie."
+        },
+        {
+          "id": "C",
+          "text": "„Mis Slaptoji agentė\" („Miss Congeniality\", 2000)",
+          "isCorrect": true,
+          "explanation": "Tai išsiskiriantis atsakymas. „Mis Slaptojoje agentėje\" pagrindinį FTB agentės Gracie Hart vaidmenį atliko Sandra Bullock, o ne Julia Roberts."
+        },
+        {
+          "id": "D",
+          "text": "„Geriausio draugo vestuvės\" („My Best Friend's Wedding\", 1997)",
+          "isCorrect": false,
+          "explanation": "Vaidino. Julia Roberts suvaidino Julianne, bandančią sužlugdyti geriausio draugo vestuves."
+        }
+      ]
+    },
+    {
+      "id": "Q0022",
+      "category": "romcom_90s_00s",
+      "type": "multiple_choice",
+      "question": "Kokiu būdu filme „Jums laiškas\" („You've Got Mail\", 1998) bendrauja pagrindiniai herojai, nežinodami tikrosios vienas kito tapatybės?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Elektroniniais laiškais internete",
+          "isCorrect": true,
+          "explanation": "Teisinga. Kathleen (Meg Ryan) ir Joe (Tom Hanks) anonimiškai susirašinėja el. paštu, realiame gyvenime būdami verslo konkurentai – mažo knygyno savininkė ir knygynų tinklo magnatas."
+        },
+        {
+          "id": "B",
+          "text": "Laiškais paštu",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Popieriniai laiškai – ankstesnių epochų motyvas; šio filmo esmė kaip tik buvo tuomet naujoviškas bendravimas internetu."
+        },
+        {
+          "id": "C",
+          "text": "Radijo laidoje",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Radijo laida yra „Nemiegančių Sietle\" siužeto elementas, o ne „Jums laiškas\"."
+        },
+        {
+          "id": "D",
+          "text": "Telefonu per pažinčių liniją",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Herojai bendravo ne telefonu, o el. laiškais – filmo pavadinimas nurodo AOL pašto pranešimą „You've got mail\"."
+        }
+      ]
+    },
+    {
+      "id": "Q0023",
+      "category": "romcom_90s_00s",
+      "type": "true_false",
+      "question": "1995 m. komedija „Beprotiška mokykla\" („Clueless\") yra laisva Jane Austen romano „Ema\" adaptacija.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisinga. „Clueless\" perkelia „Emos\" siužetą apie piršlybomis užsiimančią heroję į Beverli Hilso mokyklą; Cher Horowitz (Alicia Silverstone) yra šiuolaikinė Emos versija."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Filmas iš tiesų laisvai adaptuoja Jane Austen „Emą\" – tai vienas garsiausių klasikos perkėlimo į paauglių komediją pavyzdžių."
+        }
+      ]
+    },
+    {
+      "id": "Q0024",
+      "category": "romcom_90s_00s",
+      "type": "multiple_choice",
+      "question": "Koks yra pagrindinės herojės Andie Anderson tikslas filme „Kaip prarasti vaikiną per 10 dienų\" („How to Lose a Guy in 10 Days\", 2003)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Parašyti žurnalo straipsnį, kaip tipinėmis klaidomis atbaidyti vaikiną per 10 dienų",
+          "isCorrect": true,
+          "explanation": "Teisinga. Žurnalistė Andie (Kate Hudson) rašo straipsnį ir tyčia daro visas „santykių klaidas\", o reklamos specialistas Benas (Matthew McConaughey) tuo pat metu lažinasi, kad privers moterį jį įsimylėti per 10 dienų."
+        },
+        {
+          "id": "B",
+          "text": "Laimėti loterijoje ir išvykti iš miesto",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Loterijos motyvo filme nėra – siužetas sukasi apie žurnalo eksperimentą ir lažybas."
+        },
+        {
+          "id": "C",
+          "text": "Atkeršyti buvusiam sužadėtiniui",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Andie veikia ne iš keršto – ji vykdo profesinę užduotį žurnalui."
+        },
+        {
+          "id": "D",
+          "text": "Suorganizuoti sesers vestuves",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Vestuvių organizavimas – kitų romantinių komedijų motyvas; čia esmė yra straipsnis apie santykių klaidas."
+        }
+      ]
+    },
+    {
+      "id": "Q0025",
+      "category": "romcom_90s_00s",
+      "type": "odd_one_out",
+      "question": "Kuriame iš šių filmų NEVAIDINO Hugh Grant?",
+      "options": [
+        {
+          "id": "A",
+          "text": "„Keturios vestuvės ir vienerios laidotuvės\" („Four Weddings and a Funeral\", 1994)",
+          "isCorrect": false,
+          "explanation": "Vaidino. Šis filmas Hugh Grantą pavertė tarptautine žvaigžde ir pelnė jam „Auksinį gaublį\"."
+        },
+        {
+          "id": "B",
+          "text": "„Notingo kalva\" („Notting Hill\", 1999)",
+          "isCorrect": false,
+          "explanation": "Vaidino. Grantas atliko knygyno savininko Williamo vaidmenį šalia Julios Roberts."
+        },
+        {
+          "id": "C",
+          "text": "„Džeris Magvairas\" („Jerry Maguire\", 1996)",
+          "isCorrect": true,
+          "explanation": "Tai išsiskiriantis atsakymas. „Džeryje Magvaire\" pagrindinį sporto agento vaidmenį atliko Tom Cruise, o ne Hugh Grant."
+        },
+        {
+          "id": "D",
+          "text": "„Tegyvuoja meilė\" („Love Actually\", 2003)",
+          "isCorrect": false,
+          "explanation": "Vaidino. Grantas šiame filme suvaidino Didžiosios Britanijos ministrą pirmininką, įsimylėjusį savo darbuotoją Natalie."
+        }
+      ]
+    }
+  ]
+}

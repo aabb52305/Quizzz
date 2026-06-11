@@ -1,0 +1,3540 @@
+{
+  "questions": [
+    {
+      "id": "Q0001",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kuriais metais Amerikos psichologų asociacija (APA) pripažino teisės psichologiją kaip atskirą specializaciją?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1991 m.",
+          "isCorrect": false,
+          "explanation": "1991 m. 41-asis APA skyrius patvirtino specialias rekomendacijas teisės psichologams, tačiau specializacija dar nebuvo pripažinta."
+        },
+        {
+          "id": "B",
+          "text": "2001 m.",
+          "isCorrect": true,
+          "explanation": "Teisės psichologija, kaip atskira specializacija, APA pripažinta 2001 metais."
+        },
+        {
+          "id": "C",
+          "text": "1980 m.",
+          "isCorrect": false,
+          "explanation": "1980 m. buvo įkurtas APA Psichologijos ir teisės skyrius, bet specializacija pripažinta vėliau."
+        },
+        {
+          "id": "D",
+          "text": "1969 m.",
+          "isCorrect": false,
+          "explanation": "1969 m. buvo įkurta Amerikos psichologijos ir teisės draugija, o ne pripažinta specializacija."
+        }
+      ]
+    },
+    {
+      "id": "Q0002",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kas 1908 m. JAV išleido knygą „Liudytojo vieta“ (On the Witness Stand)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "H. Gross",
+          "isCorrect": false,
+          "explanation": "H. Gross 1898 m. parašė veikalą „Psichologija tardytojams“, o ne „Liudytojo vieta“."
+        },
+        {
+          "id": "B",
+          "text": "S. Freud",
+          "isCorrect": false,
+          "explanation": "Freud 1906 m. Austrijos teisėjams nurodė psichologijos žinių svarbą, bet šios knygos neparašė."
+        },
+        {
+          "id": "C",
+          "text": "H. Munsterberg",
+          "isCorrect": true,
+          "explanation": "Profesorius H. Munsterberg 1908 m. JAV išleido knygą „Liudytojo vieta“ (On the Witness Stand)."
+        },
+        {
+          "id": "D",
+          "text": "K. Marbe",
+          "isCorrect": false,
+          "explanation": "K. Marbe 1922 m. pateikė išvadas civiliniam teismui, bet minėtos knygos autorius yra ne jis."
+        }
+      ]
+    },
+    {
+      "id": "Q0003",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kuriais metais Stanley Milgram atliko garsųjį paklusimo autoritetui eksperimentą?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1953 m.",
+          "isCorrect": false,
+          "explanation": "Eksperimentas atliktas dešimtmečiu vėliau – 1963 m."
+        },
+        {
+          "id": "B",
+          "text": "1963 m.",
+          "isCorrect": true,
+          "explanation": "Stanley Milgram paklusimo autoritetui eksperimentą atliko 1963 m."
+        },
+        {
+          "id": "C",
+          "text": "1973 m.",
+          "isCorrect": false,
+          "explanation": "1973 m. nėra eksperimento data; jis atliktas 1963 m."
+        },
+        {
+          "id": "D",
+          "text": "1984 m.",
+          "isCorrect": false,
+          "explanation": "1984 m. yra Milgram mirties metai, o ne eksperimento data."
+        }
+      ]
+    },
+    {
+      "id": "Q0004",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuris veiksnys NEPRIKLAUSO Milgram eksperimente nustatytoms paklusimo priežastims?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Emocinis atstumas iki aukos",
+          "isCorrect": false,
+          "explanation": "Tai viena iš Milgram nustatytų paklusimo priežasčių – kuo didesnis emocinis atstumas, tuo lengviau paklūstama."
+        },
+        {
+          "id": "B",
+          "text": "Valdžios artumas ir teisėtumas",
+          "isCorrect": false,
+          "explanation": "Tai Milgram nurodyta paklusimo priežastis – valdžios fizinis artumas ir suvoktas teisėtumas didina paklusnumą."
+        },
+        {
+          "id": "C",
+          "text": "Dalyvio finansinis atlygis",
+          "isCorrect": true,
+          "explanation": "Finansinis atlygis nebuvo įvardytas kaip paklusimo priežastis – skaidrėse minimos emocinis atstumas, valdžios artumas ir teisėtumas, institucinis prestižas ir nepaklusnaus dalyvio išlaisvinantis elgesys."
+        },
+        {
+          "id": "D",
+          "text": "Valdžios institucinis prestižas",
+          "isCorrect": false,
+          "explanation": "Institucinis prestižas (pvz., universiteto autoritetas) yra viena iš paklusimo priežasčių."
+        }
+      ]
+    },
+    {
+      "id": "Q0005",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kuris psichologijos ir teisės sąveikos aspektas angliškai vadinamas „psychology of the law“?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Psichologija teisės taikymo praktikoje",
+          "isCorrect": false,
+          "explanation": "Psichologija teisės taikymo praktikoje atitinka „psychology in the law“."
+        },
+        {
+          "id": "B",
+          "text": "Psichologija „šalia“ teisės",
+          "isCorrect": false,
+          "explanation": "Psichologija „šalia“ teisės atitinka „psychology by the law“."
+        },
+        {
+          "id": "C",
+          "text": "Teisės psichologija",
+          "isCorrect": true,
+          "explanation": "„Psychology of the law“ atitinka teisės psichologiją – psichologinius procesus, vykstančius kuriant, naudojant, taikant ir vykdant teisę."
+        },
+        {
+          "id": "D",
+          "text": "Teismo ekspertizė",
+          "isCorrect": false,
+          "explanation": "Teismo ekspertizė nėra vienas iš trijų skaidrėse išskirtų sąveikos aspektų."
+        }
+      ]
+    },
+    {
+      "id": "Q0006",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Asocialus elgesys visada yra antisocialus.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": false,
+          "explanation": "Teiginys klaidingas – skaidrėse aiškiai nurodyta, kad asocialus elgesys nebūtinai yra antisocialus."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": true,
+          "explanation": "Teisingai – asocialus elgesys apibūdinamas kaip nukrypimas nuo socialinių normų, tačiau jis nebūtinai yra antisocialus (nukreiptas prieš visuomenę)."
+        }
+      ]
+    },
+    {
+      "id": "Q0007",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Asocialaus elgesio formulėje Easoc = f (Ms + Sps + Ias) raidės „Sps“ reiškia:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Socialinius-psichologinius veiksnius",
+          "isCorrect": true,
+          "explanation": "Formulėje Sps žymi socialinius-psichologinius veiksnius."
+        },
+        {
+          "id": "B",
+          "text": "Makrosocialinius veiksnius",
+          "isCorrect": false,
+          "explanation": "Makrosocialinius veiksnius formulėje žymi Ms."
+        },
+        {
+          "id": "C",
+          "text": "Individualius-asmenybinius veiksnius",
+          "isCorrect": false,
+          "explanation": "Individualius-asmenybinius veiksnius žymi Ias."
+        },
+        {
+          "id": "D",
+          "text": "Specifinius psichofiziologinius veiksnius",
+          "isCorrect": false,
+          "explanation": "Tokio dėmens formulėje nėra – Sps reiškia socialinius-psichologinius veiksnius."
+        }
+      ]
+    },
+    {
+      "id": "Q0008",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuris kriterijus NĖRA priskiriamas asocialaus elgesio išskyrimo kriterijams?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Statistinis",
+          "isCorrect": false,
+          "explanation": "Statistinis kriterijus (nukrypimas nuo statistinės normos) yra vienas iš asocialaus elgesio išskyrimo kriterijų."
+        },
+        {
+          "id": "B",
+          "text": "Moralinis (etinis)",
+          "isCorrect": false,
+          "explanation": "Moralinis (etinis) kriterijus yra vienas iš išskyrimo kriterijų."
+        },
+        {
+          "id": "C",
+          "text": "Ekonominis",
+          "isCorrect": true,
+          "explanation": "Ekonominis kriterijus nėra minimas – išskiriami statistinis, moralinis (etinis), psichologinis-medicininis ir teisinis kriterijai."
+        },
+        {
+          "id": "D",
+          "text": "Teisinis",
+          "isCorrect": false,
+          "explanation": "Teisinis kriterijus (elgesio atitikimas teisės normoms) yra vienas iš išskyrimo kriterijų."
+        }
+      ]
+    },
+    {
+      "id": "Q0009",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kurie psichologai pasiūlė ir išplėtojo kognityvinį interviu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "R. P. Fisher ir R. E. Geiselman",
+          "isCorrect": true,
+          "explanation": "Kognityvinį interviu pasiūlė ir išplėtojo amerikiečių teismo psichologai R. P. Fisher ir R. E. Geiselman."
+        },
+        {
+          "id": "B",
+          "text": "J. Thibaut ir L. Walker",
+          "isCorrect": false,
+          "explanation": "Thibaut ir Walker yra procedūrinio teisingumo kontrolės modelio (1975) autoriai."
+        },
+        {
+          "id": "C",
+          "text": "M. Steller ir G. Koehnken",
+          "isCorrect": false,
+          "explanation": "Steller ir Koehnken (1989) susiję su realybės požymiais parodymų turinio analizėje."
+        },
+        {
+          "id": "D",
+          "text": "S. L. Blader ir T. R. Tyler",
+          "isCorrect": false,
+          "explanation": "Blader ir Tyler (2003) sukūrė procedūrinio teisingumo keturių komponentų modelį."
+        }
+      ]
+    },
+    {
+      "id": "Q0010",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuris būdas NEPRIKLAUSO keturiems kognityvinio interviu informacijos atkūrimo būdams?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Įvykio konteksto atkūrimas",
+          "isCorrect": false,
+          "explanation": "Tai vienas iš keturių kognityvinio interviu būdų, padedančių atkurti svarbią informaciją."
+        },
+        {
+          "id": "B",
+          "text": "Hipnozės taikymas",
+          "isCorrect": true,
+          "explanation": "Hipnozė nėra kognityvinio interviu būdas – išskiriami konteksto atkūrimas, detalus apibūdinimas, atkūrimas skirtingu nuoseklumu ir perspektyvos keitimas."
+        },
+        {
+          "id": "C",
+          "text": "Įvykio atkūrimas skirtingu nuoseklumu",
+          "isCorrect": false,
+          "explanation": "Įvykio atkūrimas skirtingu nuoseklumu (pvz., nuo pabaigos) yra vienas iš keturių būdų."
+        },
+        {
+          "id": "D",
+          "text": "Pasakojimo perspektyvos keitimas",
+          "isCorrect": false,
+          "explanation": "Pasakojimo perspektyvos keitimas yra vienas iš keturių kognityvinio interviu būdų."
+        }
+      ]
+    },
+    {
+      "id": "Q0011",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Su kuria tyrėja siejama informacijos pokyčio hipotezė, aiškinanti įsimintos informacijos kitimą?",
+      "options": [
+        {
+          "id": "A",
+          "text": "E. Loftus",
+          "isCorrect": true,
+          "explanation": "Informacijos pokyčio hipotezė siejama su E. Loftus – ji apima neegzistuojančių objektų įtraukimą ir užduodamų klausimų pobūdžio poveikį."
+        },
+        {
+          "id": "B",
+          "text": "A. Binet",
+          "isCorrect": false,
+          "explanation": "Binet buvo vienas iš Europos psichologų, publikavusių teisės psichologijos straipsnius 1909–1918 m., bet ne šios hipotezės autorius."
+        },
+        {
+          "id": "C",
+          "text": "W. Stern",
+          "isCorrect": false,
+          "explanation": "Stern taip pat publikavo ankstyvuosius teisės psichologijos darbus, bet informacijos pokyčio hipotezė priklauso ne jam."
+        },
+        {
+          "id": "D",
+          "text": "S. Milgram",
+          "isCorrect": false,
+          "explanation": "Milgram tyrė paklusimą autoritetui, o ne liudytojų atminties pokyčius."
+        }
+      ]
+    },
+    {
+      "id": "Q0012",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Liudytojo parodymų „patikimumas“ (reliability, credibility) yra objektyvus matas, nepriklausantis nuo vertintojo.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": false,
+          "explanation": "Teiginys klaidingas – patikimumas yra tikėtinumas, kurį parodymams suteikia proceso dalyvis, todėl sprendimas apie patikimumą yra subjektyvi realybė."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": true,
+          "explanation": "Teisingai – patikimumas yra subjektyvus vertinimas, kurį parodymams suteikia teisininkas, ekspertas ar prisiekusysis, o tikslumas (accuracy) nurodo, kiek parodymai atitinka tiesą."
+        }
+      ]
+    },
+    {
+      "id": "Q0013",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kiek iš viso realybės požymių išskiriama Steller ir Koehnken (1989) parodymų turinio analizės sistemoje?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "isCorrect": false,
+          "explanation": "Požymių yra daugiau – sistemą sudaro 19 požymių, suskirstytų į 5 grupes."
+        },
+        {
+          "id": "B",
+          "text": "19",
+          "isCorrect": true,
+          "explanation": "Steller ir Koehnken sistemoje išskiriama 19 realybės požymių, suskirstytų į 5 grupes (bendrieji požymiai, ypatingasis turinys, turinio ypatumai, motyvacinis turinys, nusikaltimui būdingi elementai)."
+        },
+        {
+          "id": "C",
+          "text": "25",
+          "isCorrect": false,
+          "explanation": "Sistemoje yra ne 25, o 19 požymių."
+        },
+        {
+          "id": "D",
+          "text": "7",
+          "isCorrect": false,
+          "explanation": "7 yra tik dalis sąrašo – iš viso požymių yra 19."
+        }
+      ]
+    },
+    {
+      "id": "Q0014",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kokia pagrindinė prielaida grindžia į turinį orientuotą parodymų patikimumo vertinimo būdą?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meluojantys žmonės visada vengia akių kontakto",
+          "isCorrect": false,
+          "explanation": "Akių kontaktas priklauso neverbaliniams požymiams, t. y. į elgesį orientuotam būdui, be to, tai nėra patikima universali taisyklė."
+        },
+        {
+          "id": "B",
+          "text": "Parodymai apie realiai išgyventus įvykius kokybiškai skiriasi nuo išgalvotų parodymų",
+          "isCorrect": true,
+          "explanation": "Turinio analize pagrįsto vertinimo prielaida – realiai išgyventų įvykių parodymai kokybiškai skiriasi nuo išgalvotų, o skirtumą padeda įžvelgti realybės požymiai."
+        },
+        {
+          "id": "C",
+          "text": "Fiziologinės reakcijos tiksliai atskleidžia melą",
+          "isCorrect": false,
+          "explanation": "Fiziologinių reakcijų analizė (pvz., poligrafas) priklauso psichofiziologiniams, o ne turinio analizės metodams."
+        },
+        {
+          "id": "D",
+          "text": "Ilgesni parodymai visada yra teisingesni",
+          "isCorrect": false,
+          "explanation": "Vien parodymų ilgis nėra vertinimo prielaida – svarbi turinio kokybė ir realybės požymiai."
+        }
+      ]
+    },
+    {
+      "id": "Q0015",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuris veiksnys NĖRA situacijos veiksnys, veikiantis liudytojų parodymų tikslumą?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ginklo panaudojimas",
+          "isCorrect": false,
+          "explanation": "Ginklo panaudojimas priskiriamas situacijos veiksniams – jis nukreipia liudytojo dėmesį."
+        },
+        {
+          "id": "B",
+          "text": "Paros laikas ir nuotolis",
+          "isCorrect": false,
+          "explanation": "Paros laikas ir nuotolis yra situacijos veiksniai, veikiantys stebėjimo sąlygas."
+        },
+        {
+          "id": "C",
+          "text": "Liudytojo amžius",
+          "isCorrect": true,
+          "explanation": "Liudytojo amžius priskiriamas su liudytoju susijusiems veiksniams, o ne situacijos veiksniams."
+        },
+        {
+          "id": "D",
+          "text": "Klausimų formuluotė",
+          "isCorrect": false,
+          "explanation": "Klausimų formuluotė yra situacijos veiksnys, galintis paveikti parodymų tikslumą."
+        }
+      ]
+    },
+    {
+      "id": "Q0016",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kurios papildomos priemonės naudojamos vaikų apklausose?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Anatomiškai tikslios lėlės ir kontūriniai anatominiai piešiniai",
+          "isCorrect": true,
+          "explanation": "Vaikų apklausose kaip papildomos priemonės naudojamos anatomiškai tikslios lėlės, kontūriniai anatominiai žmogaus piešiniai ir vaikų piešiniai."
+        },
+        {
+          "id": "B",
+          "text": "Poligrafas",
+          "isCorrect": false,
+          "explanation": "Poligrafas yra psichofiziologinis melo atskleidimo metodas, netaikomas kaip vaikų apklausos priemonė."
+        },
+        {
+          "id": "C",
+          "text": "Lyginamojo klausimo testas",
+          "isCorrect": false,
+          "explanation": "Lyginamojo klausimo testas yra poligrafo testo tipas, o ne vaikų apklausos priemonė."
+        },
+        {
+          "id": "D",
+          "text": "„Devynių žingsnių“ metodas",
+          "isCorrect": false,
+          "explanation": "„Devynių žingsnių“ metodas skirtas įtariamųjų apklausai ir yra kritikuojamas, o ne taikomas vaikams."
+        }
+      ]
+    },
+    {
+      "id": "Q0017",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuris motyvas NĖRA nurodomas tarp įtariamųjų prisipažinimo motyvų?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Įrodymų gausa",
+          "isCorrect": false,
+          "explanation": "Įrodymų gausa yra vienas iš įtariamųjų prisipažinimo motyvų."
+        },
+        {
+          "id": "B",
+          "text": "Suvoktas nusikaltimo rimtumas",
+          "isCorrect": false,
+          "explanation": "Suvoktas nusikaltimo rimtumas yra vienas iš prisipažinimo motyvų."
+        },
+        {
+          "id": "C",
+          "text": "Teisininko patarimas",
+          "isCorrect": false,
+          "explanation": "Teisininko patarimas yra vienas iš prisipažinimo motyvų."
+        },
+        {
+          "id": "D",
+          "text": "Poligrafo testo rezultatai",
+          "isCorrect": true,
+          "explanation": "Poligrafo rezultatai nėra minimi tarp prisipažinimo motyvų – nurodomi įrodymų gausa, suvoktas rimtumas, teisininko patarimas ir įtariamojo kriminalinė istorija."
+        }
+      ]
+    },
+    {
+      "id": "Q0018",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Koks yra pirmasis Inbau ir kolegų „Devynių žingsnių“ įtariamųjų apklausos metodo žingsnis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pozityvi konfrontacija",
+          "isCorrect": true,
+          "explanation": "Pirmasis „Devynių žingsnių“ metodo žingsnis yra pozityvi konfrontacija."
+        },
+        {
+          "id": "B",
+          "text": "Temos vystymas",
+          "isCorrect": false,
+          "explanation": "Temos vystymas yra antrasis metodo žingsnis."
+        },
+        {
+          "id": "C",
+          "text": "Žodinis prisipažinimas",
+          "isCorrect": false,
+          "explanation": "Žodinis prisipažinimas yra aštuntasis žingsnis."
+        },
+        {
+          "id": "D",
+          "text": "Neigimų nagrinėjimas",
+          "isCorrect": false,
+          "explanation": "Neigimų nagrinėjimas yra trečiasis žingsnis."
+        }
+      ]
+    },
+    {
+      "id": "Q0019",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Viena iš „Devynių žingsnių“ metodo kritikos krypčių yra padidėjusi klaidingo prisipažinimo tikimybė.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisingai – metodas kritikuojamas dėl klaidingo prisipažinimo tikimybės, neteisėtų apgaule gautų įrodymų, „bumerango“ efekto, nepasitikėjimo skatinimo ir kitų problemų."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Teiginys yra teisingas – klaidingo prisipažinimo tikimybė yra aiškiai įvardyta tarp metodo kritikos punktų."
+        }
+      ]
+    },
+    {
+      "id": "Q0020",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kuris iš šių variantų YRA vienas iš melagingo prisipažinimo tipų?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Priverstinai internalizuotas melagingas prisipažinimas",
+          "isCorrect": true,
+          "explanation": "Išskiriami trys tipai: savanoriškas, priverstinai paklūstantis ir priverstinai internalizuotas melagingas prisipažinimas."
+        },
+        {
+          "id": "B",
+          "text": "Spontaniškai užmirštas prisipažinimas",
+          "isCorrect": false,
+          "explanation": "Tokio melagingo prisipažinimo tipo nėra – tai išgalvotas terminas."
+        },
+        {
+          "id": "C",
+          "text": "Procedūrinis prisipažinimas",
+          "isCorrect": false,
+          "explanation": "„Procedūrinis prisipažinimas“ nėra melagingo prisipažinimo tipas."
+        },
+        {
+          "id": "D",
+          "text": "Statistinis prisipažinimas",
+          "isCorrect": false,
+          "explanation": "„Statistinis prisipažinimas“ neegzistuoja – statistinis yra vienas iš asocialaus elgesio kriterijų."
+        }
+      ]
+    },
+    {
+      "id": "Q0021",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kas yra „įterptas melas“ (embedded lies)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neteisingas tvirtinimas, pateikiamas sąmoningai",
+          "isCorrect": false,
+          "explanation": "Tai atviro melo (lying, deception) apibrėžimas."
+        },
+        {
+          "id": "B",
+          "text": "Svarbios informacijos nutylėjimas siekiant suklaidinti",
+          "isCorrect": false,
+          "explanation": "Tai informacijos maskavimo (concealing, omission lies) apibrėžimas."
+        },
+        {
+          "id": "C",
+          "text": "Melagingos informacijos įterpimas į pasakojimą, paremtą realiu patyrimu",
+          "isCorrect": true,
+          "explanation": "Įterptas melas – tai melagingos informacijos įterpimas į pasakojimą, kuris pagrįstas realiu patyrimu."
+        },
+        {
+          "id": "D",
+          "text": "Nesąmoningas atminties iškraipymas",
+          "isCorrect": false,
+          "explanation": "Nesąmoningas iškraipymas nėra melas – melas reikalauja sąmoningo ketinimo suklaidinti."
+        }
+      ]
+    },
+    {
+      "id": "Q0022",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuri sritis NEPRIKLAUSO trims melo atpažinimo metodų sritims pagal Alaskar ir kt. (2023)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Psichologiniai metodai",
+          "isCorrect": false,
+          "explanation": "Psichologiniai metodai (verbaliniai/neverbaliniai požymiai, apklausos technikos) yra viena iš trijų sričių."
+        },
+        {
+          "id": "B",
+          "text": "Sociologiniai metodai",
+          "isCorrect": true,
+          "explanation": "Sociologiniai metodai nėra išskiriami – trys sritys yra psichologiniai, psichofiziologiniai ir skaitmeniniai metodai."
+        },
+        {
+          "id": "C",
+          "text": "Psichofiziologiniai metodai",
+          "isCorrect": false,
+          "explanation": "Psichofiziologiniai metodai (poligrafas, EyeDetect, EEG) yra viena iš trijų sričių."
+        },
+        {
+          "id": "D",
+          "text": "Skaitmeniniai metodai",
+          "isCorrect": false,
+          "explanation": "Skaitmeniniai metodai (automatinis melo atpažinimas mašininio mokymosi algoritmais) yra viena iš trijų sričių."
+        }
+      ]
+    },
+    {
+      "id": "Q0023",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kas yra vadinamoji „Otelo klaida“ atskleidžiant melą?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Netikėjimas sakoma tiesa, kai klaidingai sprendžiama apie sąžiningą žmogų",
+          "isCorrect": true,
+          "explanation": "Otelo klaida – tai netikėjimas sakoma tiesa (pozityvi klaida), kai sąžiningas žmogus klaidingai laikomas melagiu."
+        },
+        {
+          "id": "B",
+          "text": "Klaidingas sprendimas, kad melagis sako tiesą",
+          "isCorrect": false,
+          "explanation": "Tai vadinamoji negatyvi klaida, o ne Otelo klaida."
+        },
+        {
+          "id": "C",
+          "text": "Melo neatpažinimas dėl patirties stokos",
+          "isCorrect": false,
+          "explanation": "Patirties stoka yra veiksnys, bet ne Otelo klaidos apibrėžimas."
+        },
+        {
+          "id": "D",
+          "text": "Poligrafo techninis gedimas",
+          "isCorrect": false,
+          "explanation": "Otelo klaida yra žmogaus vertinimo, o ne įrangos klaida."
+        }
+      ]
+    },
+    {
+      "id": "Q0024",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kurie du testų tipai išskiriami kalbant apie poligrafą?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lyginamojo klausimo testas ir kaltės pripažinimo testas",
+          "isCorrect": true,
+          "explanation": "Išskiriami du poligrafo testų tipai: lyginamojo klausimo testas ir kaltės pripažinimo testas."
+        },
+        {
+          "id": "B",
+          "text": "Projekciniai ir objektyvieji testai",
+          "isCorrect": false,
+          "explanation": "Tai bendresnė psichologinių testų klasifikacija, nesusijusi su poligrafu."
+        },
+        {
+          "id": "C",
+          "text": "Verbaliniai ir neverbaliniai testai",
+          "isCorrect": false,
+          "explanation": "Verbalinė ir neverbalinė analizė priskiriama psichologiniams melo požymiams, o ne poligrafo testų tipams."
+        },
+        {
+          "id": "D",
+          "text": "Pirminis ir antrinis testas",
+          "isCorrect": false,
+          "explanation": "Pirminė/antrinė yra prevencijos skirstymas, o ne poligrafo testų tipai."
+        }
+      ]
+    },
+    {
+      "id": "Q0025",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Viena iš priežasčių, kodėl neverbalinį elgesį sunkiau kontroliuoti nei verbalinį, yra ta, kad neverbaliniame elgesyje nebūna pauzių.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisingai – tarp keturių priežasčių nurodoma, kad neverbaliniame elgesyje nebūna pauzių, todėl jį sunkiau kontroliuoti."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Teiginys teisingas – kalboje galima padaryti pauzę, o kūno elgesys vyksta nepertraukiamai, todėl jį sunkiau kontroliuoti."
+        }
+      ]
+    },
+    {
+      "id": "Q0026",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Iš kokios kalbos kilęs terminas „penitencinis“?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Iš graikų kalbos",
+          "isCorrect": false,
+          "explanation": "Terminas kilęs ne iš graikų, o iš lotynų kalbos."
+        },
+        {
+          "id": "B",
+          "text": "Iš lotynų kalbos („poenitentiarius“)",
+          "isCorrect": true,
+          "explanation": "Terminas „penitencinis“ kilęs iš lotynų kalbos žodžio „poenitentiarius“."
+        },
+        {
+          "id": "C",
+          "text": "Iš prancūzų kalbos",
+          "isCorrect": false,
+          "explanation": "Terminas kilęs iš lotynų, o ne prancūzų kalbos."
+        },
+        {
+          "id": "D",
+          "text": "Iš anglų kalbos",
+          "isCorrect": false,
+          "explanation": "Terminas kilęs iš lotynų, o ne anglų kalbos."
+        }
+      ]
+    },
+    {
+      "id": "Q0027",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kas yra pagrindinis penitencinės psichologijos objektas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Teisėsaugos pareigūnų atranka",
+          "isCorrect": false,
+          "explanation": "Pareigūnų atranka priklauso teisėsaugos pareigūnų psichologijos sričiai."
+        },
+        {
+          "id": "B",
+          "text": "Nuteistieji, atliekantys su laisvės atėmimu susijusias bausmes, ir jų elgsena",
+          "isCorrect": true,
+          "explanation": "Pagrindinis penitencinės psichologijos objektas – nuteistieji, atliekantys su laisvės atėmimu susijusias bausmes, ir jų elgsena."
+        },
+        {
+          "id": "C",
+          "text": "Liudytojų parodymų tikslumas",
+          "isCorrect": false,
+          "explanation": "Liudytojų parodymai yra nusikaltimų tyrimo psichologijos tema."
+        },
+        {
+          "id": "D",
+          "text": "Prisiekusiųjų sprendimų priėmimas",
+          "isCorrect": false,
+          "explanation": "Prisiekusiųjų sprendimai priskiriami teismo psichologijai, o ne penitencinei psichologijai."
+        }
+      ]
+    },
+    {
+      "id": "Q0028",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuri iš šių pasekmių NĖRA priskiriama neigiamoms įkalinimo pasekmėms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gyvenimas tarp nusikaltėlių",
+          "isCorrect": false,
+          "explanation": "Gyvenimas tarp nusikaltėlių yra viena iš neigiamų įkalinimo pasekmių."
+        },
+        {
+          "id": "B",
+          "text": "Naudingų įgūdžių praradimas",
+          "isCorrect": false,
+          "explanation": "Naudingų įgūdžių praradimas yra viena iš neigiamų įkalinimo pasekmių."
+        },
+        {
+          "id": "C",
+          "text": "Socialinių ryšių sustiprėjimas",
+          "isCorrect": true,
+          "explanation": "Įkalinimas socialinius ryšius apriboja, o ne sustiprina – tarp pasekmių nurodomas būtent socialinių ryšių apribojimas."
+        },
+        {
+          "id": "D",
+          "text": "Kriminalinė identifikacija ir stigmatizacija",
+          "isCorrect": false,
+          "explanation": "Kriminalinė identifikacija ir stigmatizacija yra viena iš neigiamų įkalinimo pasekmių."
+        }
+      ]
+    },
+    {
+      "id": "Q0029",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kaip apibrėžiama probacija?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bausmės atlikimas visuomenėje",
+          "isCorrect": true,
+          "explanation": "Probacija – tai bausmės atlikimas visuomenėje, lygtinio pobūdžio alternatyva paskirtos bausmės atlikimui, apimanti priežiūrą, elgesio kontrolę ir socialinę paramą."
+        },
+        {
+          "id": "B",
+          "text": "Bausmės atlikimas griežtojo režimo kalėjime",
+          "isCorrect": false,
+          "explanation": "Probacija yra alternatyva laisvės atėmimui, o ne jo forma."
+        },
+        {
+          "id": "C",
+          "text": "Psichologinis nuteistojo įvertinimas",
+          "isCorrect": false,
+          "explanation": "Psichologinis įvertinimas yra atskira psichologinė paslauga, o ne probacijos apibrėžimas."
+        },
+        {
+          "id": "D",
+          "text": "Bausmės atidėjimas iki teismo sprendimo",
+          "isCorrect": false,
+          "explanation": "Probacija taikoma teismo sprendimu jau nuteistiems asmenims, o ne iki sprendimo."
+        }
+      ]
+    },
+    {
+      "id": "Q0030",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Probacijos tarnybos funkcijos apima ne tik nuteistojo elgesio kontrolę ir priežiūrą, bet ir socialinės paramos organizavimą bei teikimą.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisingai – probacijos tarnybos funkcijos yra nuteistojo elgesio kontrolė ir priežiūra bei socialinės paramos nuteistajam organizavimas ir teikimas."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Teiginys teisingas – socialinė parama yra antroji probacijos tarnybos funkcija greta kontrolės ir priežiūros."
+        }
+      ]
+    },
+    {
+      "id": "Q0031",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuris principas NEATITINKA psichologinės veiklos pataisos įstaigoje aspektų?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Empatija be simpatijos",
+          "isCorrect": false,
+          "explanation": "„Empatija be simpatijos“ yra vienas iš psichologinės veiklos pataisos įstaigoje aspektų."
+        },
+        {
+          "id": "B",
+          "text": "Konfrontacija be pažeminimo",
+          "isCorrect": false,
+          "explanation": "„Konfrontacija be pažeminimo“ yra vienas iš veiklos aspektų."
+        },
+        {
+          "id": "C",
+          "text": "Visiškas nuteistojo elgesio valdymas",
+          "isCorrect": true,
+          "explanation": "Tai prieštarauja principui „reiklumas be valdymo“ – psichologas turi būti reiklus, bet ne valdyti nuteistąjį."
+        },
+        {
+          "id": "D",
+          "text": "Rūpinimasis be globėjiškumo",
+          "isCorrect": false,
+          "explanation": "„Rūpinimasis be globėjiškumo“ yra vienas iš veiklos aspektų."
+        }
+      ]
+    },
+    {
+      "id": "Q0032",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuri savybė NĖRA minima apibūdinant teisėsaugos pareigūnus?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Įtarumas",
+          "isCorrect": false,
+          "explanation": "Įtarumas yra viena iš skaidrėse minimų teisėsaugos pareigūnų savybių."
+        },
+        {
+          "id": "B",
+          "text": "Pranašumas",
+          "isCorrect": false,
+          "explanation": "Pranašumo jausmas yra viena iš minimų pareigūnų savybių."
+        },
+        {
+          "id": "C",
+          "text": "Atskirtis nuo visuomenės",
+          "isCorrect": false,
+          "explanation": "Atskirtis nuo visuomenės yra viena iš minimų pareigūnų savybių."
+        },
+        {
+          "id": "D",
+          "text": "Perdėtas patiklumas",
+          "isCorrect": true,
+          "explanation": "Patiklumas neminimas – priešingai, pareigūnams būdingas įtarumas."
+        }
+      ]
+    },
+    {
+      "id": "Q0033",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Pagal Thibaut ir Walker (1975) procedūrinio teisingumo kontrolės modelį, kontrolė apima du elementus. Kuriuos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sprendimo kontrolę ir proceso kontrolę",
+          "isCorrect": true,
+          "explanation": "Pagal kontrolės modelį kontrolė apima sprendimo kontrolę ir proceso kontrolę – kuo daugiau įtakos žmogus gali daryti, tuo procedūras laiko teisingesnėmis."
+        },
+        {
+          "id": "B",
+          "text": "Formalią ir neformalią sąveiką",
+          "isCorrect": false,
+          "explanation": "Formali ir neformali sąveika priklauso Blader ir Tyler keturių komponentų modeliui."
+        },
+        {
+          "id": "C",
+          "text": "Emocinę ir kognityvinę kontrolę",
+          "isCorrect": false,
+          "explanation": "Toks skirstymas nėra kontrolės modelio dalis."
+        },
+        {
+          "id": "D",
+          "text": "Vidinę ir išorinę kontrolę",
+          "isCorrect": false,
+          "explanation": "Vidiniai ir išoriniai yra suvokto procedūrinio teisingumo veiksnių tipai, o ne kontrolės elementai."
+        }
+      ]
+    },
+    {
+      "id": "Q0034",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kas sukūrė procedūrinio teisingumo keturių komponentų modelį (2003)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S. L. Blader ir T. R. Tyler",
+          "isCorrect": true,
+          "explanation": "Keturių komponentų modelį (formalus/neformalus sprendimo priėmimas ir formali/neformali tarpasmeninė sąveika) sukūrė Blader ir Tyler 2003 m."
+        },
+        {
+          "id": "B",
+          "text": "J. Thibaut ir L. Walker",
+          "isCorrect": false,
+          "explanation": "Thibaut ir Walker 1975 m. sukūrė procedūrinio teisingumo kontrolės modelį."
+        },
+        {
+          "id": "C",
+          "text": "R. P. Fisher ir R. E. Geiselman",
+          "isCorrect": false,
+          "explanation": "Fisher ir Geiselman sukūrė kognityvinį interviu, o ne procedūrinio teisingumo modelį."
+        },
+        {
+          "id": "D",
+          "text": "M. Steller ir G. Koehnken",
+          "isCorrect": false,
+          "explanation": "Steller ir Koehnken susiję su realybės požymių sistema parodymų turinio analizėje."
+        }
+      ]
+    },
+    {
+      "id": "Q0035",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuri pozicija NEPRIKLAUSO trims suvokto neteisingumo pozicijoms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Auka, kuri kenčia nuo patirto neteisingumo",
+          "isCorrect": false,
+          "explanation": "Auka yra viena iš trijų suvokto neteisingumo pozicijų."
+        },
+        {
+          "id": "B",
+          "text": "Kaltininkas, sukėlęs neteisingumą",
+          "isCorrect": false,
+          "explanation": "Kaltininkas (asmuo, sukėlęs neteisingumą) yra viena iš trijų pozicijų."
+        },
+        {
+          "id": "C",
+          "text": "Stebėtojas, kuris pats tiesiogiai neteisingumo nepatiria",
+          "isCorrect": false,
+          "explanation": "Stebėtojas yra viena iš trijų pozicijų."
+        },
+        {
+          "id": "D",
+          "text": "Tarpininkas, sprendžiantis ginčą",
+          "isCorrect": true,
+          "explanation": "Tarpininkas neminimas – išskiriamos tik aukos, kaltininko ir stebėtojo pozicijos."
+        }
+      ]
+    },
+    {
+      "id": "Q0036",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Pirmasis Lietuvos psichologo profesinės etikos kodekso variantas buvo patvirtintas 1996 m.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": false,
+          "explanation": "Teiginys klaidingas – pirmasis variantas patvirtintas 1987 m., o 1996 m. Lietuvos psichologų sąjungos suvažiavime patvirtintas vėlesnis kodeksas."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": true,
+          "explanation": "Teisingai – pirmasis variantas patvirtintas 1987 m.; 1996 m. patvirtintas kodeksas, o naujoji redakcija parengta 2017 m., remiantis EFPA dokumentais."
+        }
+      ]
+    },
+    {
+      "id": "Q0037",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kokia yra teisės psichologijos kurso galutinio pažymio sudėtis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Egzaminas 70 proc. ir kolokviumas 30 proc.",
+          "isCorrect": true,
+          "explanation": "Pažymio sudėtis: egzaminas raštu sudaro 70 proc., o kolokviumas – 30 proc."
+        },
+        {
+          "id": "B",
+          "text": "Egzaminas 50 proc. ir kolokviumas 50 proc.",
+          "isCorrect": false,
+          "explanation": "Pažymio dalys nėra lygios – egzaminas sudaro 70 proc., kolokviumas 30 proc."
+        },
+        {
+          "id": "C",
+          "text": "Egzaminas 100 proc.",
+          "isCorrect": false,
+          "explanation": "Kolokviumas taip pat įskaičiuojamas – jis sudaro 30 proc. pažymio."
+        },
+        {
+          "id": "D",
+          "text": "Egzaminas 30 proc. ir kolokviumas 70 proc.",
+          "isCorrect": false,
+          "explanation": "Proporcijos sukeistos – egzaminas sudaro 70 proc., o kolokviumas 30 proc."
+        }
+      ]
+    },
+    {
+      "id": "Q0038",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuri šaka NEPRIKLAUSO teisės psichologijos šakoms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Teismo psichologija",
+          "isCorrect": false,
+          "explanation": "Teismo psichologija yra viena iš teisės psichologijos šakų."
+        },
+        {
+          "id": "B",
+          "text": "Penitencinė psichologija",
+          "isCorrect": false,
+          "explanation": "Penitencinė psichologija yra viena iš teisės psichologijos šakų."
+        },
+        {
+          "id": "C",
+          "text": "Organizacinė psichologija",
+          "isCorrect": true,
+          "explanation": "Organizacinė psichologija nėra teisės psichologijos šaka – išskiriamos teismo, asocialaus elgesio, nusikaltimų tyrimo, penitencinė ir teisėsaugos pareigūnų psichologija."
+        },
+        {
+          "id": "D",
+          "text": "Nusikaltimų tyrimo psichologija",
+          "isCorrect": false,
+          "explanation": "Nusikaltimų tyrimo psichologija yra viena iš teisės psichologijos šakų."
+        }
+      ]
+    },
+    {
+      "id": "Q0039",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Pagal Thibaut ir Walker, žmogus ginčo sprendimo procedūras gali įvertinti kaip teisingas, bet kartu neigiamai vertinti jų taikymo rezultatus.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisingai – Thibaut ir Walker atskleidė, kad procedūrų vertinimas ir paskirstymo rezultato vertinimas yra du savarankiški veiksniai."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Teiginys teisingas – procedūrų ir rezultatų vertinimai yra savarankiški, todėl galimi nesutampantys vertinimai abiem kryptimis."
+        }
+      ]
+    },
+    {
+      "id": "Q0040",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "2010–2011 m. tyrime teisės studijas baigę asmenys (studijavo teisę, N=49) teisėjų elgesį vertino palankiau (5,41) nei kitos grupės.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisingai – studijavusių teisę grupės teisėjų elgesio vertinimas buvo 5,41, aukštesnis nei išklausiusių teisės disciplinas (4,65) ir neišklausiusių (4,68)."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Teiginys teisingas – tyrimo duomenimis, teisę studijavusių asmenų teisėjų elgesio vertinimas (5,41) buvo aukščiausias tarp grupių."
+        }
+      ]
+    },
+    {
+      "id": "Q0041",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kokie yra trys procesai, kuriuos išgyvena ir kontroliuoja meluojantis asmuo (su kuriais siejamos melo užuominos)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Emocijos, turinio sudėtingumas ir mėginimas kontroliuoti elgesį",
+          "isCorrect": true,
+          "explanation": "Neverbalinės ir verbalinės melo užuominos siejamos su trimis procesais: emocijomis, turinio sudėtingumu ir mėginimu kontroliuoti elgesį."
+        },
+        {
+          "id": "B",
+          "text": "Atmintis, dėmesys ir mąstymas",
+          "isCorrect": false,
+          "explanation": "Tai bendrieji pažintiniai procesai, o ne trys skaidrėse išskirti su melavimu susiję procesai."
+        },
+        {
+          "id": "C",
+          "text": "Motyvacija, patirtis ir asmenybė",
+          "isCorrect": false,
+          "explanation": "Tai melo atskleidimo tikslumą veikiantys veiksniai, o ne meluojančio asmens išgyvenami procesai."
+        },
+        {
+          "id": "D",
+          "text": "Prakaitavimas, kraujospūdis ir kvėpavimas",
+          "isCorrect": false,
+          "explanation": "Tai fiziologinės reakcijos, matuojamos poligrafu, o ne trys psichologiniai procesai."
+        }
+      ]
+    },
+    {
+      "id": "Q0042",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Melas, palyginti su tiesos sakymu, yra kognityviškai sunkesnė užduotis visais atvejais, įskaitant iš anksto paruoštą melą.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": false,
+          "explanation": "Teiginys klaidingas – melas yra kognityviškai sunkesnė užduotis tik spontaniško melo atveju."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": true,
+          "explanation": "Teisingai – skaidrėse pabrėžiama, kad melas kognityviškai sunkesnis tik spontaniško melo atveju, o iš anksto paruoštas melas tokio krūvio nesukelia."
+        }
+      ]
+    },
+    {
+      "id": "Q0043",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Koks buvo pagrindinis Fisher ir Geiselman tikslas kuriant kognityvinį interviu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sukurti apklausos metodą, kuris kuo labiau stimuliuotų liudytojo atmintį ir leistų gauti kuo daugiau teisiškai svarbios informacijos",
+          "isCorrect": true,
+          "explanation": "Jų tikslas buvo sukurti tokį liudytojo apklausos metodą, kuris kuo labiau stimuliuotų atmintį ir leistų gauti kuo daugiau informacijos apie teisiniu požiūriu svarbius faktus."
+        },
+        {
+          "id": "B",
+          "text": "Sukurti metodą, padedantį priversti įtariamąjį prisipažinti",
+          "isCorrect": false,
+          "explanation": "Prisipažinimo skatinimas siejamas su Inbau „Devynių žingsnių“ metodu, o ne kognityviniu interviu."
+        },
+        {
+          "id": "C",
+          "text": "Pakeisti poligrafą apklausose",
+          "isCorrect": false,
+          "explanation": "Kognityvinis interviu nėra melo detekcijos priemonė ir nebuvo kuriamas kaip poligrafo pakaitalas."
+        },
+        {
+          "id": "D",
+          "text": "Sutrumpinti apklausos trukmę",
+          "isCorrect": false,
+          "explanation": "Metodo tikslas – informacijos kiekis ir kokybė, o ne apklausos trumpinimas."
+        }
+      ]
+    },
+    {
+      "id": "Q0044",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuris trūkumas NĖRA priskiriamas standartinės liudytojo apklausos trūkumams?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Liudytojo pasakojimas pertraukiamas užduodant klausimus",
+          "isCorrect": false,
+          "explanation": "Pasakojimo pertraukimas klausimais yra vienas iš standartinės apklausos trūkumų."
+        },
+        {
+          "id": "B",
+          "text": "Netinkamas klausimų nuoseklumas",
+          "isCorrect": false,
+          "explanation": "Netinkamas klausimų nuoseklumas yra vienas iš standartinės apklausos trūkumų."
+        },
+        {
+          "id": "C",
+          "text": "Neužmezgamas kontaktas tarp apklausėjo ir apklausiamojo",
+          "isCorrect": false,
+          "explanation": "Kontakto neužmezgimas yra vienas iš standartinės apklausos trūkumų."
+        },
+        {
+          "id": "D",
+          "text": "Per ilgas laisvas pasakojimas be klausimų",
+          "isCorrect": true,
+          "explanation": "Tai nėra minimas trūkumas – priešingai, laisvas pasakojimas vertinamas teigiamai, o problema yra jo pertraukimas."
+        }
+      ]
+    },
+    {
+      "id": "Q0045",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuri forma NĖRA priskiriama asocialaus elgesio formoms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kriminalinis elgesys",
+          "isCorrect": false,
+          "explanation": "Kriminalinis elgesys yra viena iš asocialaus elgesio formų."
+        },
+        {
+          "id": "B",
+          "text": "Valkatavimas ir benamystė",
+          "isCorrect": false,
+          "explanation": "Valkatavimas ir benamystė yra viena iš asocialaus elgesio formų."
+        },
+        {
+          "id": "C",
+          "text": "Savanoriška veikla bendruomenėje",
+          "isCorrect": true,
+          "explanation": "Savanoriška veikla yra prosocialaus elgesio pavyzdys, o ne asocialaus elgesio forma."
+        },
+        {
+          "id": "D",
+          "text": "Bėgimas iš namų",
+          "isCorrect": false,
+          "explanation": "Bėgimas iš namų yra viena iš asocialaus elgesio formų."
+        }
+      ]
+    },
+    {
+      "id": "Q0046",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kokia dalis buvusių kalinių JAV per 3 metus po paleidimo iš kalėjimo yra įkalinami pakartotinai?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Apie 25 %",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Pakartotinio įkalinimo rodiklis yra gerokai didesnis – tai rodo, kad įkalinimas yra neveiksminga atgrasymo priemonė."
+        },
+        {
+          "id": "B",
+          "text": "Apie 45 %",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Realus rodiklis viršija pusę – jis siekia du trečdalius paleistųjų."
+        },
+        {
+          "id": "C",
+          "text": "Apie 67 %",
+          "isCorrect": true,
+          "explanation": "Teisinga. Per 3 metus po paleidimo iš kalėjimo 67 % buvusių nuteistųjų yra įkalinami pakartotinai – tai vienas iš argumentų, kad įkalinimas yra neveiksminga atgrasymo priemonė."
+        },
+        {
+          "id": "D",
+          "text": "Apie 90 %",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Nors rodiklis didelis, jis nesiekia 90 % – šaltinyje nurodoma 67 %."
+        }
+      ]
+    },
+    {
+      "id": "Q0047",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Ką atskleidė Willis (2020) etnografinis tyrimas apie socialinę klasę ir atkuriamojo teisingumo procesą?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Socialinė klasė neturi jokios įtakos dalyvavimui atkuriamosiose praktikose",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tyrimas kaip tik parodė, kad socialinė klasė turi reikšmės dalyvių galimybėms procese."
+        },
+        {
+          "id": "B",
+          "text": "Jaunuoliai iš socioekonomiškai nepalankios aplinkos gali būti prastesnėje padėtyje, nes procesas palankesnis verbaliai sklandesniems dalyviams",
+          "isCorrect": true,
+          "explanation": "Teisinga. Willis pastebėjo, kad jaunuoliai iš darbininkų klasės šeimų sunkiau atsakinėjo į atvirus klausimus atkuriamosios apklausos metu, todėl RJ procesas gali privilegijuoti verbaliai gabesnius dalyvius iš vidurinės klasės."
+        },
+        {
+          "id": "C",
+          "text": "Turtingesni dalyviai dažniau atsisako dalyvauti konferencijose",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tyrimas lygino dalyvių verbalines galimybes proceso metu, o ne atsisakymo dalyvauti dažnį."
+        },
+        {
+          "id": "D",
+          "text": "Socialinė klasė lemia tik žalos atlyginimo dydį",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tyrimo išvados susijusios su saviraiškos galimybėmis procese, o ne su restitucijos dydžiu."
+        }
+      ]
+    },
+    {
+      "id": "Q0048",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Pagal atkuriamojo teisingumo filosofiją, yra priimtina komunikuoti aukai lūkestį arba daryti spaudimą, kad ji atleistų pažeidėjui.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Spaudimas atleisti nėra priimtina RJ filosofijos ir praktikos dalis – tai literatūroje įvardijama kaip susirūpinimą kelianti rizika, kurią reikia stebėti."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": true,
+          "explanation": "Teisinga. Lūkesčių komunikavimas ar spaudimas aukoms atleisti pažeidėjams nėra priimtinas RJ filosofijos aspektas; būsimi tyrimai turėtų vertinti, ar dalyvavusios aukos nesijautė verčiamos atleisti."
+        }
+      ]
+    },
+    {
+      "id": "Q0049",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Iš kurios kultūros tradicijų kilo atkuriamojo teisingumo konferencijų (conferencing) modelis ir kada jis buvo formaliai įteisintas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Iš Šiaurės Amerikos vietinių tautų tradicijų, įteisintas Kanadoje 1990 m.",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Iš Šiaurės Amerikos vietinių tautų tradicijų kilo ratų (circles) modelis, o ne konferencijos."
+        },
+        {
+          "id": "B",
+          "text": "Iš Naujosios Zelandijos maorių „whanau\" bendruomeninių susirinkimų, formaliai įteisintas 1989 m. įstatymu",
+          "isCorrect": true,
+          "explanation": "Teisinga. Konferencijų modelis kilo iš maorių „whanau\" bendruomeninės konferencijos tradicijos ir buvo formaliai įteisintas Naujojoje Zelandijoje 1989 m. priėmus Vaikų, jaunimo ir jų šeimų įstatymą."
+        },
+        {
+          "id": "C",
+          "text": "Iš Melanezijos „Kastom\" praktikų, įteisintas Papua Naujojoje Gvinėjoje 1963 m.",
+          "isCorrect": false,
+          "explanation": "Neteisinga. 1963 m. PNG aktas pripažino paprotines praktikas, tačiau konferencijų modelis kilo iš maorių tradicijos Naujojoje Zelandijoje."
+        },
+        {
+          "id": "D",
+          "text": "Iš kvakerių bendruomenių praktikų, įteisintas JAV 1970 m.",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Kvakerių ir menonitų tradicijos prisidėjo prie bendros RJ filosofijos, bet konferencijų modelis kilo iš maorių praktikos."
+        }
+      ]
+    },
+    {
+      "id": "Q0050",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Koks yra „saugotojo\" (keeper) vaidmuo ir kas yra „kalbėjimo daiktas\" (talking piece) taikos ratuose (circles)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Saugotojas užtikrina tvarkingą ir sąžiningą diskusiją, o kalbėjimo daiktas – simbolinis objektas, suteikiantis jį laikančiam dalyviui teisę kalbėti",
+          "isCorrect": true,
+          "explanation": "Teisinga. Kanados vietinių tautų bendruomenėse ratą sušaukia „saugotojas\", palaikantis tvarką ir diskusijos kryptingumą, be kita ko, leisdamas ratu „kalbėjimo daiktą\" – prasmingą simbolinį objektą, kurį laikantis dalyvis gali pristatyti savo požiūrį."
+        },
+        {
+          "id": "B",
+          "text": "Saugotojas yra ginkluotas pareigūnas, o kalbėjimo daiktas – teisėjo plaktukas",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Saugotojas nėra apsaugos pareigūnas, o kalbėjimo daiktas yra kultūriškai prasmingas simbolinis objektas, ne teismo atributas."
+        },
+        {
+          "id": "C",
+          "text": "Saugotojas saugo bylos dokumentus, o kalbėjimo daiktas – garso įrašymo įrenginys",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Šios sąvokos susijusios ne su dokumentais ar technika, o su rato proceso vedimu ir kalbėjimo eilės tvarka."
+        },
+        {
+          "id": "D",
+          "text": "Saugotojas atstovauja aukai, o kalbėjimo daiktas – raštiškas susitarimas",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Saugotojas yra neutralus proceso vedėjas, o ne aukos atstovas; susitarimas yra rato rezultatas, ne kalbėjimo daiktas."
+        }
+      ]
+    },
+    {
+      "id": "Q0051",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kuo, pagal King (2008), atkuriamasis teisingumas konceptualiai skiriasi nuo terapinės jurisprudencijos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tai sinonimai – jokio skirtumo nėra",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Nors sąvokos panašios, jos turi konceptualių skirtumų – skiriasi jų dėmesio objektas."
+        },
+        {
+          "id": "B",
+          "text": "RJ siekia tiesiogiai atitaisyti aukai padarytą žalą, o TJ tiria, kaip pati teisės sistema ir jos taikymas sociopsichologiškai veikia joje dalyvaujančius asmenis",
+          "isCorrect": true,
+          "explanation": "Teisinga. RJ orientuotas į tiesioginį žalos aukai sušvelninimą, o TJ pripažįsta teisės taikymo sociopsichologinį poveikį asmenims sistemoje – kaip teisė veikia žmones ekonomiškai, socialiai ir jų santykiuose; TJ pavyzdžiai – specializuoti narkotikų, psichikos sveikatos ir smurto artimoje aplinkoje teismai."
+        },
+        {
+          "id": "C",
+          "text": "RJ taikomas tik nepilnamečiams, o TJ tik suaugusiems",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Abi kryptys taikomos ir nepilnamečiams, ir suaugusiems – skirtumas yra ne amžiaus grupėje."
+        },
+        {
+          "id": "D",
+          "text": "RJ veikia tik civilinėse bylose, o TJ tik baudžiamosiose",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Abi kryptys taikomos įvairiose teisės srityse – skirtumas yra jų konceptualiame dėmesio objekte."
+        }
+      ]
+    },
+    {
+      "id": "Q0052",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Vertinamieji tyrimai atskleidė didesnį dalyvių pasitenkinimą konferencijomis (91 %) nei aukos ir nusikaltėlio mediacija (82 %).",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisinga. McCold ir Wachtel (2002) duomenimis, pasitenkinimas konferencijomis siekė 91 %, o mediacija – 82 %; kiti tyrimai taip pat rodė aukštą (apie 85 %) pasitenkinimą konferencijomis, o pasitenkinimo lygis buvo tiesiogiai susijęs su didesniu dalyvavimu."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Šie skaičiai atitinka tyrimų duomenis – konferencijos sulaukė didesnio dalyvių pasitenkinimo nei mediacija, o formalūs teismo procesai – nuosekliai mažesnio."
+        }
+      ]
+    },
+    {
+      "id": "Q0053",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kokia yra Papua Naujosios Gvinėjos kaimo teismų (Village Courts) pirminė funkcija ir kuo jie remiasi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Skirti griežčiausias bausmes remiantis nacionaline baudžiamąja teise",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Kaimo teismų paskirtis priešinga – jie siekia ne bausti, o taikiai spręsti ginčus."
+        },
+        {
+          "id": "B",
+          "text": "Siekti taikių ginčų sprendimų, remiantis „Kastom\" – paprotinėmis praktikomis, pripažintomis 1963 m. įstatymu",
+          "isCorrect": true,
+          "explanation": "Teisinga. PNG kaimo teismų pirminė funkcija – siekti taikių ginčų sprendimų mediacijos būdu prieš pereinant prie formalaus proceso; jie remiasi „Kastom\" (paprotinėmis praktikomis), pripažintomis Vietinių papročių pripažinimo įstatyme (1963)."
+        },
+        {
+          "id": "C",
+          "text": "Nagrinėti tik žemės nuosavybės ginčus",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Kaimo teismų funkcija nėra apribota žemės ginčais – jų esmė yra taikus ginčų sprendimas pagal papročius."
+        },
+        {
+          "id": "D",
+          "text": "Vykdyti tarptautinių teismų sprendimus",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Kaimo teismai yra vietos lygmens paprotinės justicijos institucija, nesusijusi su tarptautinių sprendimų vykdymu."
+        }
+      ]
+    },
+    {
+      "id": "Q0054",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuris procesas NEPRIKLAUSO trims pagrindiniams atkuriamojo teisingumo metodams?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aukos ir nusikaltėlio mediacija",
+          "isCorrect": false,
+          "explanation": "Priklauso. Mediacija yra vienas atpažįstamiausių RJ metodų – aukos ir pažeidėjo susitikimas dalyvaujant mediatoriui."
+        },
+        {
+          "id": "B",
+          "text": "Prisiekusiųjų teismas",
+          "isCorrect": true,
+          "explanation": "Tai išsiskiriantis atsakymas. Prisiekusiųjų teismas yra formalaus rungtyniško baudžiamojo proceso institutas, o ne atkuriamojo teisingumo metodas."
+        },
+        {
+          "id": "C",
+          "text": "Konferencijos",
+          "isCorrect": false,
+          "explanation": "Priklauso. Konferencijos, kilusios iš maorių tradicijų, yra vienas iš trijų pagrindinių RJ procesų."
+        },
+        {
+          "id": "D",
+          "text": "Taikos ratai",
+          "isCorrect": false,
+          "explanation": "Priklauso. Ratai, kilę iš Šiaurės Amerikos vietinių tautų modelių, yra trečiasis pagrindinis RJ procesas."
+        }
+      ]
+    },
+    {
+      "id": "Q0055",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Ką nustatė Bonta ir kolegų (2006) tyrimas apie atkuriamojo teisingumo poveikį skirtingos rizikos pažeidėjams?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Poveikis buvo reikšmingesnis mažos rizikos grupei nei didelės rizikos grupei",
+          "isCorrect": true,
+          "explanation": "Teisinga. Tyrimas nustatė, kad RJ poveikis buvo reikšmingesnis mažos rizikos pažeidėjams; autoriai taip pat nesutiko su teiginiu, kad reabilitacinis gydymas mažos rizikos pažeidėjams iš esmės neveiksmingas."
+        },
+        {
+          "id": "B",
+          "text": "Poveikis buvo vienodas abiem grupėms",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tyrime nustatytas skirtumas tarp grupių – poveikis nebuvo vienodas."
+        },
+        {
+          "id": "C",
+          "text": "RJ visiškai neveikė nė vienos grupės",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tyrimas užfiksavo poveikį, ypač mažos rizikos grupei."
+        },
+        {
+          "id": "D",
+          "text": "Poveikis buvo reikšmingesnis tik smurtiniams nusikaltėliams",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tyrimas lygino mažos ir didelės rizikos pažeidėjus, o ne smurtinius ir nesmurtinius nusikaltėlius."
+        }
+      ]
+    },
+    {
+      "id": "Q0056",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kada terminas „atkuriamasis teisingumas\" (restorative justice) pateko į šiuolaikinės kriminologijos žodyną ir kada prasidėjo atpažįstamos praktikos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Terminas – XX a. šeštojo dešimtmečio viduryje, praktikos – aštuntojo dešimtmečio pradžioje",
+          "isCorrect": true,
+          "explanation": "Teisinga. Terminas į modernios kriminologijos žodyną pateko XX a. šeštojo dešimtmečio viduryje (apie 1950-ųjų vidurį), o šiai krypčiai priskiriamos praktikos prasidėjo aštuntojo dešimtmečio pradžioje (apie 1970-uosius)."
+        },
+        {
+          "id": "B",
+          "text": "Terminas ir praktikos atsirado tik 1990 m.",
+          "isCorrect": false,
+          "explanation": "Neteisinga. 1990 m. siejami su terapinės jurisprudencijos atsiradimu; RJ terminas ir praktikos atsirado anksčiau."
+        },
+        {
+          "id": "C",
+          "text": "Terminas – XIX a. pabaigoje, praktikos – po Pirmojo pasaulinio karo",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Nors RJ idėjų šaknys siekia senovės tekstus, pats terminas modernioje kriminologijoje atsirado XX a. viduryje."
+        },
+        {
+          "id": "D",
+          "text": "Terminas – 2000 m., paskelbus JT vadovą",
+          "isCorrect": false,
+          "explanation": "Neteisinga. JT vadovas tik apibendrino jau egzistuojančią praktiką – terminas vartotas gerokai anksčiau."
+        }
+      ]
+    },
+    {
+      "id": "Q0057",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Atkuriamoji apklausa (restorative inquiry) yra labai formali procedūra su griežtai struktūruotomis taisyklėmis, panaši į teismo apklausą.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Atkuriamoji apklausa yra priešingame kontinuumo gale nei formalios procedūros – ji labai neformali."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": true,
+          "explanation": "Teisinga. Atkuriamosios praktikos išsidėsčiusios kontinuume nuo labai neformalių iki labai formalių: atkuriamoji apklausa yra labai neformali ir naudoja atvirus, neteisiančius klausimus, skatinančius supratimą, empatiją ir perspektyvos priėmimą, o formalumo pavyzdys – griežtai struktūruotos aukos ir nusikaltėlio konferencijos."
+        }
+      ]
+    },
+    {
+      "id": "Q0058",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kas yra terapinė jurisprudencija (TJ)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Teisės šaka, reguliuojanti psichoterapeutų licencijavimą",
+          "isCorrect": false,
+          "explanation": "Neteisinga. TJ nėra teisės šaka, skirta psichoterapeutų veiklai reguliuoti – tai mokslinė kryptis, tirianti pačios teisės poveikį žmonių psichinei sveikatai."
+        },
+        {
+          "id": "B",
+          "text": "Tarpdisciplininė mokslo šaka, tirianti teisės ir jos taikymo psichotraumuojantį poveikį teisinių procesų dalyviams",
+          "isCorrect": true,
+          "explanation": "Teisinga. TJ sujungia teisę su psichologija, socialiniu darbu, psichiatrija ir kitais mokslais, o jos pagrindinis tikslas – išaiškinti ir sumažinti teisės psichotraumuojantį poveikį proceso dalyviams."
+        },
+        {
+          "id": "C",
+          "text": "Medicinos teisės sritis, nagrinėjanti gydytojų atsakomybę",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Gydytojų civilinę ar baudžiamąją atsakomybę nagrinėja medicinos teisė, o ne terapinė jurisprudencija."
+        },
+        {
+          "id": "D",
+          "text": "Teismo psichiatrijos ekspertizių atlikimo metodika",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Teismo psichiatrijos ekspertizės yra forensikos sritis; TJ tiria, kaip pati teisė ir jos taikymas veikia žmonių psichinę gerovę."
+        }
+      ]
+    },
+    {
+      "id": "Q0059",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kuris įvykis laikomas oficialia terapinės jurisprudencijos atsiradimo data?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1990 m. pasirodžiusi Davido Wexlerio knyga „Therapeutic Jurisprudence: The Law as a Therapeutic Agent\"",
+          "isCorrect": true,
+          "explanation": "Teisinga. Oficialia TJ atsiradimo data laikomi 1990 m., kai buvo išleista JAV teisės psichologo Davido Wexlerio knyga apie teisę kaip terapinį veiksnį."
+        },
+        {
+          "id": "B",
+          "text": "1997 m. įsteigtas pirmasis psichikos sveikatos teismas",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Pirmasis psichikos sveikatos teismas (1997 m.) buvo praktinis TJ idėjų taikymas, bet ne pačios mokslo šakos atsiradimo data."
+        },
+        {
+          "id": "C",
+          "text": "1988 m. paskelbtas Lind ir Tylerio procedūrinio teisingumo tyrimas",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Lind ir Tylerio darbas svarbus procedūrinio teisingumo psichologijai, tačiau jis nelaikomas TJ atsiradimo pradžia."
+        },
+        {
+          "id": "D",
+          "text": "2002 m. JAV Kongreso priimtas psichikos sveikatos teismų įstatymas",
+          "isCorrect": false,
+          "explanation": "Neteisinga. 2002 m. JAV Kongresas pradėjo įteisinti psichikos sveikatos teismus visoje šalyje, bet TJ kaip mokslo šaka atsirado anksčiau."
+        }
+      ]
+    },
+    {
+      "id": "Q0060",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kurie du teisės mokslininkai laikomi terapinės jurisprudencijos pradininkais?",
+      "options": [
+        {
+          "id": "A",
+          "text": "E. Lind ir T. R. Tyler",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Lind ir Tyler yra procedūrinio teisingumo socialinės psichologijos tyrinėtojai, o ne TJ pradininkai."
+        },
+        {
+          "id": "B",
+          "text": "Michael Perlin ir Ginger Lerner-Wren",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Perlin nagrinėjo negalios teisę ir sukūrė „pretekstualizmo\" sąvoką, o Lerner-Wren įsteigė pirmąjį psichikos sveikatos teismą, tačiau jie nėra TJ įkūrėjai."
+        },
+        {
+          "id": "C",
+          "text": "David Wexler ir Bruce Winick",
+          "isCorrect": true,
+          "explanation": "Teisinga. Davidui Wexleriui ir Bruce'ui Winickui priskiriamas formalus terapinės jurisprudencijos koncepcijos sukūrimas ir plėtojimas."
+        },
+        {
+          "id": "D",
+          "text": "Howard Zehr ir John Braithwaite",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Zehr ir Braithwaite yra atkuriamojo teisingumo, o ne terapinės jurisprudencijos teoretikai."
+        }
+      ]
+    },
+    {
+      "id": "Q0061",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Pagal terapinę jurisprudenciją, psichotraumuojantis teisės poveikis žmogaus psichinei sveikatai yra tyčinis, kylantis iš teisę taikančių pareigūnų piktos valios.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. TJ pabrėžia, kad šis poveikis nėra tyčinis – jis kyla ne iš pareigūnų piktos valios, o iš pačios teisės prigimties."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": true,
+          "explanation": "Teisinga. TJ požiūriu psichotraumuojantis poveikis jokiu būdu nėra tyčinis – jis siejamas su asmens „nuasmeninimu\", t. y. teisei būdingu abstrakčiu ir suprimityvintu požiūriu į žmogų."
+        }
+      ]
+    },
+    {
+      "id": "Q0062",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kas, pagal TJ, yra pagrindinis proceso dalyvio patiriamos įtampos ir potencialios psichinės žalos šaltinis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Realaus žmogaus „nuasmeninimas\" – realios asmenybės pakeitimas abstrakčiu „proceso dalyvio\" vaizdu",
+          "isCorrect": true,
+          "explanation": "Teisinga. Įžengęs į „teisės imperiją\" žmogus praranda žmogiškąsias savybes ir tampa tik „kaltinamuoju\", „liudytoju\" ar „ieškovu\" su pareigų ir teisių sąrašu – šis nuasmeninimas yra pagrindinis įtampos šaltinis."
+        },
+        {
+          "id": "B",
+          "text": "Per ilgi teismo procesai ir bylų vilkinimas",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Procesų trukmė gali didinti stresą, tačiau straipsnyje pagrindiniu žalos šaltiniu įvardijamas būtent nuasmeninimas, o ne bylų trukmė."
+        },
+        {
+          "id": "C",
+          "text": "Nepakankamas teisėjų skaičius teismuose",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Teisėjų trūkumas yra organizacinė problema, bet ne TJ įvardijamas esminis psichotraumuojančio poveikio šaltinis."
+        },
+        {
+          "id": "D",
+          "text": "Žiniasklaidos dėmesys rezonansinėms byloms",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Viešumas gali būti papildomas streso veiksnys, tačiau TJ esminiu šaltiniu laiko pačios teisės abstraktų požiūrį į žmogų."
+        }
+      ]
+    },
+    {
+      "id": "Q0063",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Ką reiškia teisinė „įstatymo žinojimo prezumpcija\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Teisėjas privalo išaiškinti įstatymą kiekvienam proceso dalyviui",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Prezumpcija nereikalauja aiškinti įstatymo – priešingai, ji daro prielaidą, kad aiškinti nereikia, nes visi įstatymą jau žino."
+        },
+        {
+          "id": "B",
+          "text": "Be įrodymų priimama, kad visi žino įstatymą",
+          "isCorrect": true,
+          "explanation": "Teisinga. Pagal šią prezumpciją be jokių įrodymų laikoma, kad visi asmenys žino įstatymą, nors realus žmogus teisinėje aplinkoje dažnai jaučiasi pasimetęs ir menkai informuotas."
+        },
+        {
+          "id": "C",
+          "text": "Įstatymai galioja tik juos paskelbus oficialiame leidinyje",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tai įstatymų paskelbimo ir įsigaliojimo taisyklė, o ne įstatymo žinojimo prezumpcija."
+        },
+        {
+          "id": "D",
+          "text": "Asmuo laikomas nekaltu, kol jo kaltė neįrodyta",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tai nekaltumo prezumpcija – kita teisinė prezumpcija, nesusijusi su įstatymo žinojimu."
+        }
+      ]
+    },
+    {
+      "id": "Q0064",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Psichotraumuojantis teisės poveikis yra universalus – jį gali patirti bet kuris teisinių procesų dalyvis, įskaitant teisėjus ir kitus pareigūnus.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisinga. Straipsnio išvadose pabrėžiama, kad nėra nė vienos proceso dalyvio pozicijos, kurią užimantis asmuo būtų visiškai apsaugotas nuo neigiamo poveikio psichinei sveikatai – jį patiria ir teisėjai, advokatai, ekspertai."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Klaidinga manyti, kad pareigūnai apsaugoti nuo neigiamo poveikio – pvz., Kauno pedofilijos byloje didžiulį psichologinį spaudimą patyrė advokatai, ekspertai ir jų šeimų nariai."
+        }
+      ]
+    },
+    {
+      "id": "Q0065",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kurie teisinių procesų dalyviai, pagal TJ, yra labiausiai pažeidžiami?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tie, kurie tampa procesinių veiksmų objektais (įtariamieji, kaltinamieji, nukentėjusieji, liudytojai)",
+          "isCorrect": true,
+          "explanation": "Teisinga. Labiausiai pažeidžiami yra procesinių veiksmų objektai: baudžiamajame procese – įtariamieji, kaltinamieji, nukentėjusieji ir liudytojai; civiliniame – ginčo šalys; administraciniame – teisės pažeidėjai."
+        },
+        {
+          "id": "B",
+          "text": "Prokurorai ir ikiteisminio tyrimo pareigūnai",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Pareigūnai taip pat gali patirti neigiamą poveikį, tačiau jie nėra procesinių veiksmų objektai, todėl nelaikomi labiausiai pažeidžiamais."
+        },
+        {
+          "id": "C",
+          "text": "Teismo posėdžių sekretoriai",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Teismo personalas patiria darbo stresą, bet straipsnyje labiausiai pažeidžiamais įvardijami procesinių veiksmų objektai."
+        },
+        {
+          "id": "D",
+          "text": "Žurnalistai, stebintys teismo procesus",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Žurnalistai nėra teisinio proceso dalyviai, kuriems taikomi procesiniai veiksmai."
+        }
+      ]
+    },
+    {
+      "id": "Q0066",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kokį nenumatytą neigiamą padarinį, TJ tyrimų duomenimis, sukėlė 1994 m. JAV direktyva „Nesakyk. Neklausk\" („Don't ask. Don't tell\")?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Padaugėjo karininkų atleidimų iš tarnybos",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Straipsnyje aptariamas ne atleidimų skaičius, o psichologinis poveikis – izoliacija ir atsiribojimas."
+        },
+        {
+          "id": "B",
+          "text": "Homoseksualių karininkų izoliaciją ir atsiribojimą nuo aplinkinių",
+          "isCorrect": true,
+          "explanation": "Teisinga. Tyrimas parodė, kad negalėdami atskleisti savo orientacijos karininkai negalėjo dalytis patirtimi su kitais, o tai neigiamai paveikė jų psichologinę būseną ir sukėlė izoliaciją."
+        },
+        {
+          "id": "C",
+          "text": "Padidėjusį smurtą kariniuose daliniuose",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tyrime nustatytas padarinys buvo psichologinė izoliacija, o ne smurto padidėjimas."
+        },
+        {
+          "id": "D",
+          "text": "Sumažėjusį norą stoti į karinę tarnybą",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Direktyvos poveikis buvo tirtas jau tarnaujančių karininkų psichologinei būsenai, o ne stojančiųjų motyvacijai."
+        }
+      ]
+    },
+    {
+      "id": "Q0067",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuris priekaištas NEPRIKLAUSO terapinei jurisprudencijai išsakomos kritikos grupėms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Naujumo stoka",
+          "isCorrect": false,
+          "explanation": "Priklauso. Kritikai teigia, kad TJ tik atkartoja seniai žinomą kaltinimą, jog teisė nepakankamai humaniška."
+        },
+        {
+          "id": "B",
+          "text": "Sampratos neaiškumas",
+          "isCorrect": false,
+          "explanation": "Priklauso. Kritikuojama, kad „psichotraumuojančio poveikio\" sąvoka yra pernelyg plati ir neapibrėžta."
+        },
+        {
+          "id": "C",
+          "text": "Per švelnių bausmių skatinimas recidyvistams",
+          "isCorrect": true,
+          "explanation": "Tai išsiskiriantis atsakymas. Tokio priekaišto tarp penkių straipsnyje išskirtų TJ kritikos grupių nėra – TJ kritikuojama ne dėl bausmių švelnumo, o dėl naujumo stokos, sampratos neaiškumo, siūlymų stokos, neaiškumų priimant sprendimus ir paslėpto paternalizmo."
+        },
+        {
+          "id": "D",
+          "text": "Paslėptas paternalizmas",
+          "isCorrect": false,
+          "explanation": "Priklauso. Kritikai teigia, kad TJ siekia paversti proceso dalyvį bejėgiu „vaikučiu\", kurį pareigūnai turi globoti."
+        }
+      ]
+    },
+    {
+      "id": "Q0068",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kokią koncepciją straipsnio autoriai (Justickis ir Valickas) siūlo pamatiniam TJ taikymo klausimui spręsti?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trijų pakopų bausmių skyrimo modelį",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Autoriai nesiūlo bausmių skyrimo modelio – jų koncepcija skirta teisės ir TJ tikslų santykiui klasifikuoti."
+        },
+        {
+          "id": "B",
+          "text": "„Dviejų santykių tarp teisės ir TJ tikslų\" koncepciją: tikslai gali sutapti arba prieštarauti",
+          "isCorrect": true,
+          "explanation": "Teisinga. Autoriai siūlo visus TJ taikymo atvejus skirstyti į dvi grupes: kai teisės ir TJ tikslai sutampa ir kai jie prieštarauja vieni kitiems – nuo to priklauso sprendimo būdas."
+        },
+        {
+          "id": "C",
+          "text": "Privalomos psichologinės pagalbos visiems proceso dalyviams modelį",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Straipsnyje nesiūloma privaloma psichologinė pagalba – siūloma tikslų santykio analizė kiekvienu konkrečiu atveju."
+        },
+        {
+          "id": "D",
+          "text": "Visišką procesinės prievartos priemonių atsisakymą",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Autoriai pripažįsta, kad procesinė prievarta yra neatsiejama teisės dalis – siūloma ne jos atsisakyti, o „pasverti\" vertybes."
+        }
+      ]
+    },
+    {
+      "id": "Q0069",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kokias dvi svarbiausias išvadas pateikė E. Lind ir T. R. Tylerio tyrimai apie rungtynišką tiesos išaiškinimą byloje?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rungtyniškumas pailgina procesus ir padidina jų kainą",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tyrimų išvados buvo apie tiesos atskleidimą ir apsaugą nuo tendencingumo, o ne apie proceso trukmę ar kainą."
+        },
+        {
+          "id": "B",
+          "text": "Rungtyniškumas leidžia atskleisti daugiau bylai reikšmingų aplinkybių ir geriau apsaugo nuo teisėjo tendencingumo",
+          "isCorrect": true,
+          "explanation": "Teisinga. Tyrimai parodė, kad rungtyniškas procesas atskleidžia daugiau reikšmingų aplinkybių ir geriau apsaugo nuo arbitro (teisėjo) tendencingumo."
+        },
+        {
+          "id": "C",
+          "text": "Inkvizicinis procesas visada pranašesnis už rungtynišką",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tyrimų rezultatai liudijo rungtyniškos, o ne inkvizicinės sistemos naudai."
+        },
+        {
+          "id": "D",
+          "text": "Rungtyniškumas didina klaidingų nuosprendžių skaičių",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Priešingai – rungtyniškumas, tyrimų duomenimis, padeda visapusiškiau išnagrinėti bylą."
+        }
+      ]
+    },
+    {
+      "id": "Q0070",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Rungtyniškumo psichologiniai tyrimai patvirtino šimtmečius vyravusį teisinį įsitikinimą, kad kuo greičiau įtariamasis prisipažįsta kaltę, tuo geriau išaiškinama tiesa.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tyrimai šio įsitikinimo nepatvirtino – jie parodė priešingą rezultatą."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": true,
+          "explanation": "Teisinga. Tyrimai parodė, kad viskas yra priešingai: įtariamasis turi priešintis ir teikti visus argumentus savo naudai – tik taip išaiškėja visos aplinkybės, o iš karto prisipažinus daugelis aplinkybių gali likti neatskleistos."
+        }
+      ]
+    },
+    {
+      "id": "Q0071",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kas yra subjektyvus teisingumas procedūrinio teisingumo kontekste?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Proceso dalyvių subjektyvus įsitikinimas, kad pareigūno priimamas sprendimas yra teisingas",
+          "isCorrect": true,
+          "explanation": "Teisinga. Subjektyvus teisingumas – tai proceso dalyvių (net ir neturinčių teisinių žinių) įsitikinimas, kad teisėjo ar kito pareigūno sprendimas yra teisingas; tai vienas svarbiausių sėkmingo teisės taikymo tikslų."
+        },
+        {
+          "id": "B",
+          "text": "Teisėjo asmeninė nuomonė apie kaltinamojo kaltę",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Subjektyvus teisingumas apibūdina proceso dalyvių, o ne teisėjo suvokimą."
+        },
+        {
+          "id": "C",
+          "text": "Sprendimo atitikimas įstatymo raidei",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Atitikimas įstatymui yra objektyvaus, o ne subjektyvaus teisingumo matas."
+        },
+        {
+          "id": "D",
+          "text": "Visuomenės nuomonė apie teismų sistemą apskritai",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Subjektyvus teisingumas siejamas su konkretaus proceso dalyvių suvokimu, o ne su bendra visuomenės nuomone."
+        }
+      ]
+    },
+    {
+      "id": "Q0072",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Tyrimais nustatyta, kad nuteistieji, manantys, jog buvo nubausti teisingai, pasižymėjo geresne psichine sveikata nei tie, kurie savo bausmę vertino kaip neteisingą.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisinga. Psichologiniai tyrimai parodė, kad subjektyvus teisingumo suvokimas švelnina psichotraumuojantį poveikį – teisingai nubaustais save laikantys nuteistieji pasižymėjo geresne psichine sveikata."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Toks tyrimo rezultatas iš tiesų buvo gautas – suvoktas neteisingumas siejamas su įvairiais neigiamais padariniais, o suvoktas teisingumas su geresne psichine sveikata."
+        }
+      ]
+    },
+    {
+      "id": "Q0073",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kada, pagal straipsnio autorius, iškyla vertybių „pasvėrimo\" užduotis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kai teisės ir TJ tikslai sutampa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Kai tikslai sutampa, reikia kuo nuosekliau įgyvendinti ir TJ, ir teisės reikalavimus – „pasverti\" nieko nereikia."
+        },
+        {
+          "id": "B",
+          "text": "Kai teisės ir TJ tikslai prieštarauja vieni kitiems, pvz., taikant procesinės prievartos priemones",
+          "isCorrect": true,
+          "explanation": "Teisinga. Kai tikslai prieštarauja (pvz., skiriant kratą ar suėmimą), teisėjas turi „pasverti\" bylos bei įrodymų svarbą vienoje pusėje ir priemonės psichotraumuojantį poveikį kitoje."
+        },
+        {
+          "id": "C",
+          "text": "Tik skiriant bausmę už sunkius nusikaltimus",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Vertybių pasvėrimas TJ kontekste siejamas su teisės ir TJ tikslų prieštaravimu, o ne tik su sunkiais nusikaltimais."
+        },
+        {
+          "id": "D",
+          "text": "Tik civilinėse bylose dėl vaiko gyvenamosios vietos",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Vaiko gyvenamosios vietos klausimas straipsnyje pateiktas tik kaip pavyzdys, kad pasvėrimas teisėjui yra įprasta kasdienė užduotis."
+        }
+      ]
+    },
+    {
+      "id": "Q0074",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuri iš šių teisinės veiklos formų NEPRIKLAUSO terapinės jurisprudencijos dėka gimusioms naujovėms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Preventyvinė teisė",
+          "isCorrect": false,
+          "explanation": "Priklauso. Preventyvinė teisė straipsnyje įvardijama kaip viena iš TJ dėka gimusių naujų teisinės veiklos formų."
+        },
+        {
+          "id": "B",
+          "text": "Atkuriamoji justicija",
+          "isCorrect": false,
+          "explanation": "Priklauso. Atkuriamoji justicija minima tarp TJ paskatintų naujų teisės institucijų."
+        },
+        {
+          "id": "C",
+          "text": "Inkvizicinis baudžiamasis procesas",
+          "isCorrect": true,
+          "explanation": "Tai išsiskiriantis atsakymas. Inkvizicinis procesas yra šimtmečius gyvuojanti tradicinė kontinentinės teisės sistema, o ne TJ paskatinta naujovė."
+        },
+        {
+          "id": "D",
+          "text": "Bendradarbiavimu paremtos skyrybos",
+          "isCorrect": false,
+          "explanation": "Priklauso. Bendradarbiavimu paremtos skyrybos straipsnyje nurodomos kaip viena iš TJ dėka atsiradusių naujų formų."
+        }
+      ]
+    },
+    {
+      "id": "Q0075",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kodėl policininkų profesija laikoma viena iš stresiškiausių?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dėl mažo atlyginimo ir prasto visuomenės požiūrio",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Straipsnyje nurodomos kitos priežastys – darbo specifika, susijusi su kritiškais įvykiais, o ne atlyginimas."
+        },
+        {
+          "id": "B",
+          "text": "Dėl dažno susidūrimo su kritiškais įvykiais, bendravimo su priešiškai nusiteikusiais pažeidėjais ir netikėtų iškvietimų",
+          "isCorrect": true,
+          "explanation": "Teisinga. Būtent ši darbo specifika – kritiški įvykiai, priešiškai nusiteikę teisės pažeidėjai, netikėti iškvietimai į įvykio vietą – daro policininkų profesiją vieną stresiškiausių."
+        },
+        {
+          "id": "C",
+          "text": "Dėl ilgų darbo valandų biure pildant dokumentus",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Administracinė našta nėra straipsnyje nurodyta priežastis – akcentuojami kritiški ir pavojingi darbo aspektai."
+        },
+        {
+          "id": "D",
+          "text": "Dėl privalomo dalyvavimo teismo posėdžiuose",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Dalyvavimas teismuose nėra įvardytas kaip pagrindinis policininkų streso šaltinis."
+        }
+      ]
+    },
+    {
+      "id": "Q0076",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Psichologiniai padariniai, kuriuos ikiteisminio tyrimo ir teismo proceso metu patiria liudytojai, iki šiol yra išsamiai ištirti.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Straipsnyje pažymima, kad liudytojų patiriami psichologiniai padariniai iki šiol yra mažai tyrinėti."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": true,
+          "explanation": "Teisinga. Liudytojų patiriami padariniai mažai tyrinėti, nors nekyla abejonių, kad liudininkas gali tapti netiesiogine nusikalstamos veikos auka ir patirti pirminę bei antrinę žalą."
+        }
+      ]
+    },
+    {
+      "id": "Q0077",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kas yra „antrinė žala\", kurią gali patirti nukentėjusieji nuo nusikalstamos veikos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Žala, kurią sukelia pakartotinis to paties nusikaltėlio užpuolimas",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Pakartotinis nusikaltimas būtų nauja pirminė žala – antrinė žala kyla iš susidūrimo su pačia teisės sistema."
+        },
+        {
+          "id": "B",
+          "text": "Žala, kylanti iš susidūrimo su teisės sistema po patirto nusikaltimo",
+          "isCorrect": true,
+          "explanation": "Teisinga. Pirminę žalą auka patiria dėl paties nusikaltimo, o antrinę žalą neretai sukelia vėlesnis susidūrimas su teisėsaugos institucijomis ir teisės sistema."
+        },
+        {
+          "id": "C",
+          "text": "Materialiniai nuostoliai, atsiradę dėl advokato paslaugų",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Antrinė žala yra psichologinė kategorija, susijusi su teisinio proceso poveikiu, o ne finansinės išlaidos advokatui."
+        },
+        {
+          "id": "D",
+          "text": "Žala aukos šeimos nariams",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Nors padariniai gali paliesti ir šeimą, antrinės žalos sąvoka apibūdina pačios aukos patiriamą žalą dėl sąveikos su teisės sistema."
+        }
+      ]
+    },
+    {
+      "id": "Q0078",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Iš ko kilo terapinės jurisprudencijos koncepcija XX a. devintojo dešimtmečio pabaigoje?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Iš kritikos, kad psichikos sveikatos teisė sukelia „antiterapinius\" padarinius tiems, kuriems turėjo padėti",
+          "isCorrect": true,
+          "explanation": "Teisinga. TJ atsirado kaip tarpdisciplininis mokslinis požiūris, kilęs iš kritikos, jog įvairūs psichikos sveikatos teisės aspektai iš tikrųjų sukelia antiterapinius padarinius patiems žmonėms, kuriems ji buvo skirta padėti."
+        },
+        {
+          "id": "B",
+          "text": "Iš pacientų teisių gynimo organizacijų protestų",
+          "isCorrect": false,
+          "explanation": "Neteisinga. TJ kilo iš teisinės bendruomenės mokslinės kritikos, o ne iš pacientų organizacijų protestų."
+        },
+        {
+          "id": "C",
+          "text": "Iš JAV Aukščiausiojo Teismo precedentinio sprendimo",
+          "isCorrect": false,
+          "explanation": "Neteisinga. TJ nėra teismo precedento rezultatas – tai mokslinis judėjimas, pradėtas teisės mokslininkų."
+        },
+        {
+          "id": "D",
+          "text": "Iš Europos žmogaus teisių konvencijos reikalavimų",
+          "isCorrect": false,
+          "explanation": "Neteisinga. TJ kilo JAV akademinėje aplinkoje, o ne iš Europos teisės aktų."
+        }
+      ]
+    },
+    {
+      "id": "Q0079",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kur ir kada buvo įsteigtas pirmasis JAV psichikos sveikatos teismas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1990 m. Arizonoje",
+          "isCorrect": false,
+          "explanation": "Neteisinga. 1990 m. siejami su TJ atsiradimu (Wexlerio knyga), o ne su pirmuoju psichikos sveikatos teismu."
+        },
+        {
+          "id": "B",
+          "text": "1997 m. Browardo apygardoje, Floridoje",
+          "isCorrect": true,
+          "explanation": "Teisinga. Teisėja Ginger Lerner-Wren 1997 m. Browardo apygardoje (Florida) įsteigė pirmąjį JAV psichikos sveikatos teismą, skirtą dekriminalizuoti psichikos ligas."
+        },
+        {
+          "id": "C",
+          "text": "2002 m. Niujorke",
+          "isCorrect": false,
+          "explanation": "Neteisinga. 2002 m. JAV Kongresas pradėjo priimti įstatymus dėl tokių teismų plėtros visoje šalyje, bet pirmasis teismas veikė jau nuo 1997 m. Floridoje."
+        },
+        {
+          "id": "D",
+          "text": "1989 m. Naujojoje Zelandijoje",
+          "isCorrect": false,
+          "explanation": "Neteisinga. 1989 m. Naujojoje Zelandijoje priimtas įstatymas susijęs su atkuriamojo teisingumo konferencijomis jaunimui, o ne su JAV psichikos sveikatos teismu."
+        }
+      ]
+    },
+    {
+      "id": "Q0080",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kuriame JAV mieste buvo pradėti pirmieji eksperimentai su gydymu orientuotais narkotikų teismais?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Niujorke",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Pirmieji sėkmingi eksperimentai su gydymo požiūriu vyko ne Niujorke."
+        },
+        {
+          "id": "B",
+          "text": "Majamyje, Floridoje",
+          "isCorrect": true,
+          "explanation": "Teisinga. Šaltinyje nurodoma, kad gydymu orientuoto požiūrio, įtraukiančio žmones į jų pačių sveikimą, šalininkai pradėjo sėkmingai eksperimentuoti Majamyje, Floridoje."
+        },
+        {
+          "id": "C",
+          "text": "Los Andžele",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Narkotikų teismų judėjimas prasidėjo ne Kalifornijoje."
+        },
+        {
+          "id": "D",
+          "text": "Čikagoje",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Čikaga nebuvo pirmųjų narkotikų teismų eksperimentų vieta."
+        }
+      ]
+    },
+    {
+      "id": "Q0081",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Ką Michaelas Perlinas pavadino „pretekstualizmu\" (pretextualism)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Apsimetimą, kad teikiama paslauga ar gydymas, kai iš tikrųjų tai tik „vitrinos puošyba\"",
+          "isCorrect": true,
+          "explanation": "Teisinga. Perlinas pretekstualizmu pavadino apsimestinį paslaugos teikimą – pvz., „gydymą\", apie kurio realią naudą nieko nežinoma; tai tarsi pasakos imperatorius be drabužių."
+        },
+        {
+          "id": "B",
+          "text": "Teisėjų polinkį remtis precedentais",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Pretekstualizmas nesusijęs su teismų precedentų taikymu."
+        },
+        {
+          "id": "C",
+          "text": "Bylos nagrinėjimo atidėjimą be rimtos priežasties",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Sąvoka apibūdina apsimestinį paslaugų teikimą, o ne procesinį vilkinimą."
+        },
+        {
+          "id": "D",
+          "text": "Iracionalų išankstinį nusistatymą prieš psichikos ligonius",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Iracionalų nusistatymą prieš psichikos ligonius Perlinas pavadino kita sąvoka – „sanizmu\" (sanism)."
+        }
+      ]
+    },
+    {
+      "id": "Q0082",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Ką reiškia Perlino sąvoka „sanizmas\" (sanism)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perdėtą higienos reikalavimų taikymą įkalinimo įstaigose",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Sąvoka neturi nieko bendra su sanitarija ar higiena."
+        },
+        {
+          "id": "B",
+          "text": "Iracionalų išankstinį nusistatymą prieš psichikos ligomis sergančius žmones",
+          "isCorrect": true,
+          "explanation": "Teisinga. Sanizmas – tai iracionalus šališkumas (bias) žmonių, sergančių psichikos ligomis arba atitinkančių teisinį nepakaltinamumo apibrėžimą, atžvilgiu."
+        },
+        {
+          "id": "C",
+          "text": "Tikėjimą, kad visi nusikaltėliai gali pasveikti",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Sanizmas yra neigiamas išankstinis nusistatymas, o ne optimistinis tikėjimas reabilitacija."
+        },
+        {
+          "id": "D",
+          "text": "Teisėjų emocinį įsitraukimą į bylas",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Teisėjo emocinis įsitraukimas yra atskira TJ aptariama problema, nesusijusi su sanizmo sąvoka."
+        }
+      ]
+    },
+    {
+      "id": "Q0083",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kokie trys veiksniai, tyrimų duomenimis, lemia, kad žmonės jaučiasi sulaukę teisingumo (procedūrinis teisingumas)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Greitas procesas, švelni bausmė ir nemokamas advokatas",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Procedūrinio teisingumo tyrimai akcentuoja ne proceso greitį ar bausmės dydį, o dalyvavimo kokybę."
+        },
+        {
+          "id": "B",
+          "text": "Galimybė pasisakyti ir būti išklausytam, pagarbus elgesys ir institucijų patikimumo suvokimas",
+          "isCorrect": true,
+          "explanation": "Teisinga. Žmonės jaučia teisingumą, kai: 1) jiems suteikta galimybė kalbėti ir būti išgirstiems, 2) teisėjas ir personalas elgiasi pagarbiai ir oriai, 3) teisinės institucijos suvokiamos kaip patikimos, be kita ko, paaiškinus, kaip priimtas sprendimas."
+        },
+        {
+          "id": "C",
+          "text": "Bylos laimėjimas, žalos atlyginimas ir viešas atsiprašymas",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Procedūrinis teisingumas susijęs su proceso, o ne su rezultato (laimėjimo ar kompensacijos) suvokimu."
+        },
+        {
+          "id": "D",
+          "text": "Prisiekusiųjų dalyvavimas, viešumas ir apeliacijos teisė",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tai formalios procesinės garantijos, bet ne trys tyrimuose nustatyti subjektyvaus teisingumo jausmo veiksniai."
+        }
+      ]
+    },
+    {
+      "id": "Q0084",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Tyrimų duomenimis, tik apie 25 % smurtautojų, lankančių specialią smurtautojų gydymo programą, nutraukia ir fizinį, ir psichologinį smurtą prieš auką.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisinga. Tyrimai rodo, kad apie 25 % programą lankančių smurtautojų nutraukia visą smurtą, apie 50 % nutraukia fizinį, bet tęsia psichologinį smurtą, o dar 25 % tęsia abu smurto tipus net lankydami programą."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Šie skaičiai atitinka tyrimų duomenis – visišką smurto nutraukimą pasiekia tik maždaug ketvirtadalis programos dalyvių."
+        }
+      ]
+    },
+    {
+      "id": "Q0085",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Browardo apygardos psichikos sveikatos teisme moterys sudaro apie 25 % bylų, nors bendroje baudžiamosios justicijos populiacijoje jų yra mažiau nei 10 %.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisinga. Maždaug 25 % psichikos sveikatos teismo bylų sudaro moterys – tai per didelis atstovavimas, palyginti su mažiau nei 10 % moterų dalimi visoje baudžiamosios justicijos sistemoje."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Šie duomenys atitinka šaltinį – moterų dalis psichikos sveikatos teisme (apie 25 %) gerokai viršija jų dalį bendroje sistemoje (mažiau nei 10 %)."
+        }
+      ]
+    },
+    {
+      "id": "Q0086",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kaip narkotikų teismai paprastai reaguoja į gydymo dalyvio atkrytį (recidyvą vartojant)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Iš karto skiria laisvės atėmimo bausmę",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Narkotikų teismų filosofija priešinga – suprantama, kad priklausomybės gydymas dažnai apima atkryčius."
+        },
+        {
+          "id": "B",
+          "text": "Yra kantrūs ir tęsia bylos priežiūrą, jei asmuo grįžta į gydymą",
+          "isCorrect": true,
+          "explanation": "Teisinga. Suprasdami, kad priklausomybių gydymas yra sunkus ir dažnai turi atkryčių, šie teismai elgiasi kantriai ir toliau prižiūri bylą, jei kaltinamasis grįžta į gydymą."
+        },
+        {
+          "id": "C",
+          "text": "Perduoda bylą prisiekusiųjų teismui",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Atkrytis nesukelia bylos perdavimo prisiekusiesiems – tai prieštarautų problemų sprendimo teismų logikai."
+        },
+        {
+          "id": "D",
+          "text": "Automatiškai pašalina asmenį iš programos be galimybės grįžti",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Automatinis pašalinimas prieštarautų terapiniam požiūriui – teismai išlaiko bylą, kol asmuo tęsia gydymą."
+        }
+      ]
+    },
+    {
+      "id": "Q0087",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuris teismas NEPRIKLAUSO terapine jurisprudencija grindžiamiems specializuotiems (problemų sprendimo) teismams?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Narkotikų teismas",
+          "isCorrect": false,
+          "explanation": "Priklauso. Narkotikų teismai buvo vieni pirmųjų terapinių teismų, siūlančių gydymą vietoj įkalinimo."
+        },
+        {
+          "id": "B",
+          "text": "Psichikos sveikatos teismas",
+          "isCorrect": false,
+          "explanation": "Priklauso. Psichikos sveikatos teismai skirti dekriminalizuoti psichikos ligas ir užtikrinti gydymo priežiūrą."
+        },
+        {
+          "id": "C",
+          "text": "Konstitucinis teismas",
+          "isCorrect": true,
+          "explanation": "Tai išsiskiriantis atsakymas. Konstitucinis teismas vertina teisės aktų atitiktį konstitucijai – tai ne TJ principais grindžiamas problemų sprendimo teismas."
+        },
+        {
+          "id": "D",
+          "text": "Veteranų teismas",
+          "isCorrect": false,
+          "explanation": "Priklauso. Veteranų teismai padeda iš karo grįžusiems kariams gauti pagalbą dėl narkotikų, psichikos sveikatos ir kitų problemų."
+        }
+      ]
+    },
+    {
+      "id": "Q0088",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kurie principai, panašūs į motyvacinio interviu metodą, taikomi TJ (problemų sprendimo) teismuose?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Empatijos išreiškimas, konfrontacijos vengimas ir neatitikimų tarp elgesio bei asmeninių tikslų tyrinėjimas",
+          "isCorrect": true,
+          "explanation": "Teisinga. Pagrindiniai principai: išreikšti empatiją klausantis be teisimo ir kaltinimo, vengti konfrontacijos, tyrinėti neatitikimus tarp asmens elgesio ir jo gyvenimo tikslų bei eiti kartu su pasipriešinimu pateikiant naujos informacijos."
+        },
+        {
+          "id": "B",
+          "text": "Griežta konfrontacija ir gąsdinimas bausmėmis",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Konfrontacijos rekomenduojama vengti – ginčas su žmogumi tik didina jo gynybiškumą ir yra neproduktyvus."
+        },
+        {
+          "id": "C",
+          "text": "Visiškas teisėjo neutralumas ir emocinis atsiribojimas",
+          "isCorrect": false,
+          "explanation": "Neteisinga. TJ kaip tik keičia tradicinį neutralumą – teisėjas turi perteikti rūpestį, šilumą ir supratimą."
+        },
+        {
+          "id": "D",
+          "text": "Sprendimų priėmimas be kaltinamojo dalyvavimo",
+          "isCorrect": false,
+          "explanation": "Neteisinga. TJ pabrėžia asmens balsą ir dalyvavimą – tikslas yra motyvuoti žmogų pačiam naudotis siūlomais ištekliais."
+        }
+      ]
+    },
+    {
+      "id": "Q0089",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Sunkių nusikaltimų psichikos sveikatos teismo tyrime nustatyta, kad daugiau nei 50 % asmenų, siųstų procesinio veiksnumo (kompetencijos) atstatymui, jo atstatyti apskritai nepavyko.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisinga. Tyrimas parodė, kad daugiau nei 50 % asmenų kompetencijos atstatyti nepavyko, o dar 25 % ji buvo atstatyta gydymo metu, tačiau grįžus į teisinę sistemą jie vėl prarado procesinį veiksnumą."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Šie duomenys atitinka tyrimo rezultatus – kompetencijos atstatymas nepavyko daugiau nei pusei siųstųjų."
+        }
+      ]
+    },
+    {
+      "id": "Q0090",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Browardo apygardos psichologijos praktikantų duomenimis, koks yra santykis tarp sutinkančių ir atsisakančių psichikos sveikatos teismo paslaugų?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Beveik visi kaltinamieji sutinka su nukreipimu",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Realybė priešinga – dauguma kaltinamųjų paslaugų atsisako."
+        },
+        {
+          "id": "B",
+          "text": "Vienam sutinkančiam tenka maždaug keturi atsisakantys kaltinamieji",
+          "isCorrect": true,
+          "explanation": "Teisinga. Praktikantų duomenimis, kiekvienam klientui, priimančiam nukreipimą į psichikos sveikatos teismą, tenka maždaug keturi kaltinamieji, kurie paslaugų atsisako – todėl reikia ieškoti ir kitų pagalbos būdų."
+        },
+        {
+          "id": "C",
+          "text": "Pusė sutinka, pusė atsisako",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Atsisakančiųjų dalis gerokai didesnė – santykis apie 4:1 atsisakančiųjų naudai."
+        },
+        {
+          "id": "D",
+          "text": "Atsisakyti neleidžiama – dalyvavimas privalomas",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Savanoriškumas yra svarbi TJ filosofijos dalis – galutinį sprendimą paprastai priima pats kaltinamasis."
+        }
+      ]
+    },
+    {
+      "id": "Q0091",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kokią kliūtį teisingumo sistemai sukuria federaliniai HIPAA įstatymai?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Saugodami sveikatos informacijos privatumą, jie trukdo teisingumo institucijoms gauti duomenis apie asmens gydymo pažangą",
+          "isCorrect": true,
+          "explanation": "Teisinga. HIPAA įstatymai, saugantys sveikatos priežiūros informacijos privatumą, neleidžia teisingumo institucijoms gauti įrašų, reikalingų asmens gydymo pažangai nustatyti."
+        },
+        {
+          "id": "B",
+          "text": "Jie draudžia teisėjams skirti gydymą vietoj bausmės",
+          "isCorrect": false,
+          "explanation": "Neteisinga. HIPAA reguliuoja sveikatos informacijos privatumą, o ne teismų teisę skirti gydymą."
+        },
+        {
+          "id": "C",
+          "text": "Jie reikalauja visus kaltinamuosius testuoti dėl narkotikų",
+          "isCorrect": false,
+          "explanation": "Neteisinga. HIPAA nesusijęs su privalomu testavimu – tai privatumo apsaugos teisės aktas."
+        },
+        {
+          "id": "D",
+          "text": "Jie įpareigoja skelbti gydymo rezultatus viešai",
+          "isCorrect": false,
+          "explanation": "Neteisinga. HIPAA veikia priešingai – riboja, o ne įpareigoja atskleisti sveikatos informaciją."
+        }
+      ]
+    },
+    {
+      "id": "Q0092",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kurie yra keturi pagrindiniai atkuriamojo teisingumo (RJ) principai pagal Karp (2019)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bausmė, izoliacija, atgrasymas ir priežiūra",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tai retribucinio (atpildo) teisingumo, o ne atkuriamojo teisingumo elementai."
+        },
+        {
+          "id": "B",
+          "text": "Įtraukus sprendimų priėmimas, žalos atitaisymas, aktyvi atskaitomybė ir pasitikėjimo atkūrimas",
+          "isCorrect": true,
+          "explanation": "Teisinga. Keturi pagrindiniai RJ principai: 1) įtraukus sprendimų priėmimas dalyvaujant labiausiai su įvykiu susijusiems asmenims, 2) žalos atitaisymas ir nukentėjusiųjų gydymas, 3) aktyvi atskaitomybė – žalą padarę asmenys prisiima atsakomybę, 4) pasitikėjimo atkūrimas."
+        },
+        {
+          "id": "C",
+          "text": "Anonimiškumas, konfidencialumas, neutralumas ir formalumas",
+          "isCorrect": false,
+          "explanation": "Neteisinga. RJ kaip tik pabrėžia tiesioginį dalyvavimą ir atvirą dialogą, o ne anonimiškumą ar formalumą."
+        },
+        {
+          "id": "D",
+          "text": "Kaltės nustatymas, įrodymų rinkimas, nuosprendis ir apeliacija",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tai tradicinio baudžiamojo proceso etapai, o ne atkuriamojo teisingumo principai."
+        }
+      ]
+    },
+    {
+      "id": "Q0093",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kuris autorius laikomas šiuolaikinio atkuriamojo teisingumo judėjimo „seneliu\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "John Braithwaite",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Braithwaite yra svarbus RJ teoretikas, sukūręs reintegracinės gėdos koncepciją, bet judėjimo „seneliu\" vadinamas ne jis."
+        },
+        {
+          "id": "B",
+          "text": "Howard Zehr",
+          "isCorrect": true,
+          "explanation": "Teisinga. Zehr išplėtojo RJ idealus, sukūrė teorinę sistemą, metusią iššūkį retribucinėms praktikoms, ir yra laikomas judėjimo „seneliu\" (grandfather of the movement)."
+        },
+        {
+          "id": "C",
+          "text": "David Wexler",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Wexler yra terapinės jurisprudencijos, o ne atkuriamojo teisingumo pradininkas."
+        },
+        {
+          "id": "D",
+          "text": "Carl Rogers",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Rogers yra humanistinės psichologijos atstovas, kurio terapinės sąlygos siejamos su RJ fasilitatorių kompetencijomis, bet jis nėra RJ judėjimo įkūrėjas."
+        }
+      ]
+    },
+    {
+      "id": "Q0094",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kokias tris dimensijas apima „Shalom\" konstruktas pagal Zehr?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fizinę gerovę, socialinę (tarpasmeninę) gerovę ir moralinę-etinę gerovę",
+          "isCorrect": true,
+          "explanation": "Teisinga. Shalom apima: 1) fizinę gerovę (patenkinti maisto, drabužių, būsto poreikiai), 2) socialinę gerovę (taikūs ir harmoningi santykiai be priespaudos), 3) moralinę-etinę gerovę (sąžiningas elgesys nesijaučiant kaltam dėl nusižengimų)."
+        },
+        {
+          "id": "B",
+          "text": "Bausmę, atgailą ir atleidimą",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Shalom apibūdina „visiško gerumo\" būseną trijose gerovės dimensijose, o ne bausmės ir atgailos procesą."
+        },
+        {
+          "id": "C",
+          "text": "Kūną, protą ir sielą",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Nors skamba panašiai, Zehr dimensijos yra konkretesnės: fizinė, socialinė ir moralinė-etinė gerovė."
+        },
+        {
+          "id": "D",
+          "text": "Praeitį, dabartį ir ateitį",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Shalom nėra laiko dimensijų konstruktas – tai trijų gerovės sričių visuma."
+        }
+      ]
+    },
+    {
+      "id": "Q0095",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kuo, pagal Braithwaite, reintegracinė gėda skiriasi nuo stigmatizuojančios gėdos?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reintegracinė gėda smerkia elgesį, bet ne patį žmogų, o stigmatizuojanti gėda komunikuoja, kad pažeidėjas yra blogas žmogus",
+          "isCorrect": true,
+          "explanation": "Teisinga. Destruktyvi stigmatizuojanti gėda sako, kad pažeidėjas yra blogas žmogus, o konstruktyvi reintegracinė gėda komunikuoja, kad jis atliko taisykles pažeidžiantį veiksmą, kartu priimant jį kaip vertingą bendruomenės narį."
+        },
+        {
+          "id": "B",
+          "text": "Reintegracinė gėda taikoma tik nepilnamečiams",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Skirtumas yra ne amžiaus grupėje, o tame, ar smerkiamas elgesys, ar pats asmuo."
+        },
+        {
+          "id": "C",
+          "text": "Stigmatizuojanti gėda yra veiksmingesnė prevencijos priemonė",
+          "isCorrect": false,
+          "explanation": "Neteisinga. RJ teorija laiko stigmatizuojančią gėdą destruktyvia, o reintegracinę – konstruktyvia."
+        },
+        {
+          "id": "D",
+          "text": "Tai sinonimai, reiškiantys tą patį procesą",
+          "isCorrect": false,
+          "explanation": "Neteisinga. RJ mokslininkai daro svarbų skirtumą tarp šių dviejų gėdos formų – jos veikia priešingai."
+        }
+      ]
+    },
+    {
+      "id": "Q0096",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kas yra aukos ir nusikaltėlio konferencija (victim–offender conferencing, VOC)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Teismo posėdis, kuriame auka skaito poveikio pareiškimą",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Aukos poveikio pareiškimas yra formalaus teismo proceso dalis – VOC vyksta už tradicinio teismo ribų."
+        },
+        {
+          "id": "B",
+          "text": "Tiesioginis aukos ir nusikaltėlio susitikimas, kuriame dalijamasi mintimis bei jausmais ir kartu kuriamas susitarimas dėl žalos atlyginimo",
+          "isCorrect": true,
+          "explanation": "Teisinga. VOC (dar vadinama aukos ir nusikaltėlio mediacija) – tai susitikimas akis į akį, leidžiantis abiem pusėms pasidalyti išgyvenimais ir kartu sukonstruoti restitucijos susitarimą, suteikiantis įgalinimo ir užbaigtumo jausmą."
+        },
+        {
+          "id": "C",
+          "text": "Nusikaltėlio apklausa dalyvaujant aukos advokatui",
+          "isCorrect": false,
+          "explanation": "Neteisinga. VOC nėra apklausa – tai savanoriškas mediacinis dialogas, kuriam vadovauja fasilitatorius."
+        },
+        {
+          "id": "D",
+          "text": "Mokslinė konferencija apie viktimologiją",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tai ne akademinis renginys, o atkuriamojo teisingumo praktika, suvedanti auką ir pažeidėją."
+        }
+      ]
+    },
+    {
+      "id": "Q0097",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kuo atkuriamojo teisingumo konferencija (RJC) skiriasi nuo aukos ir nusikaltėlio konferencijos (VOC)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "RJC vyksta tik kalėjimuose",
+          "isCorrect": false,
+          "explanation": "Neteisinga. RJC vieta nėra apribota kalėjimais – skirtumas yra dalyvių rate."
+        },
+        {
+          "id": "B",
+          "text": "RJC (dar vadinama šeimos grupės konferencija) įtraukia abiejų pusių socialinės paramos sistemas, todėl susitikimai gerokai didesni",
+          "isCorrect": true,
+          "explanation": "Teisinga. RJC fasilitatorius paprašo abiejų pusių pasikviesti svarbius savo socialinės paramos sistemos narius – šeimą, artimuosius, gali dalyvauti ir policija, todėl susitikimai gerokai didesni nei VOC; dalyvavimas savanoriškas."
+        },
+        {
+          "id": "C",
+          "text": "RJC dalyvauja tik auka ir teisėjas",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Priešingai – RJC dalyvių ratas yra platesnis, o ne siauresnis nei VOC."
+        },
+        {
+          "id": "D",
+          "text": "RJC yra privaloma, o VOC savanoriška",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Dalyvavimas RJC taip pat yra savanoriškas – tai esminis atkuriamojo teisingumo bruožas."
+        }
+      ]
+    },
+    {
+      "id": "Q0098",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Jungtinės Amerikos Valstijos turi didžiausią įkalinimo rodiklį pasaulyje.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisinga. JAV turi aukščiausią įkalinimo rodiklį iš visų pasaulio šalių; 2018 m. apie 6,41 mln. suaugusiųjų buvo įkalinti arba prižiūrimi probacijos ar lygtinio paleidimo sistemoje."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Šaltinyje, remiantis pasauliniu kalėjimų populiacijos sąrašu, nurodoma, kad JAV įkalinimo rodiklis yra didžiausias pasaulyje."
+        }
+      ]
+    },
+    {
+      "id": "Q0099",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Keturiasdešimt penkios JAV valstijos yra kodifikavusios atkuriamąjį teisingumą savo įstatymuose ar kituose teisės aktuose.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisinga. 45 valstijos yra įtraukusios atkuriamąjį teisingumą į statutinę ar reguliacinę teisę, o mokslininkai prognozuoja, kad ateityje atkuriamosios praktikos taps dar labiau įprastos."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Šis skaičius atitinka šaltinį – atkuriamasis teisingumas kodifikuotas 45 valstijų teisėje."
+        }
+      ]
+    },
+    {
+      "id": "Q0100",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kokia teorija grindžiamas Myers ir Sweeney „Nedalomo Aš\" (Indivisible Self) gerovės modelis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Froido psichoanalize",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Modelis nėra psichoanalitinis – jis remiasi kita individualiosios psichologijos kryptimi."
+        },
+        {
+          "id": "B",
+          "text": "Adlerio teorija",
+          "isCorrect": true,
+          "explanation": "Teisinga. „Nedalomo Aš\" gerovės modelis grindžiamas Adlerio teorija ir daugiau nei dešimtmečio tyrimais, atskleidusiais vieną aukštesnės eilės faktorių – bendrąją gerovę – ir penkis antrosios eilės faktorius."
+        },
+        {
+          "id": "C",
+          "text": "Skinnerio biheviorizmu",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Modelis kilo iš humanistinės-individualiosios psichologijos tradicijos, o ne iš biheviorizmo."
+        },
+        {
+          "id": "D",
+          "text": "Piaget kognityvinės raidos teorija",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Piaget teorija aiškina vaikų mąstymo raidą ir nėra šio gerovės modelio pagrindas."
+        }
+      ]
+    },
+    {
+      "id": "Q0101",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuris faktorius NEPRIKLAUSO penkiems „Nedalomo Aš\" gerovės modelio antrosios eilės faktoriams?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kūrybinis Aš (Creative Self)",
+          "isCorrect": false,
+          "explanation": "Priklauso. Kūrybinis Aš apima mąstymą, emocijas, asmeninį veiksnumą, pozityvų humorą ir darbą."
+        },
+        {
+          "id": "B",
+          "text": "Įveikos Aš (Coping Self)",
+          "isCorrect": false,
+          "explanation": "Priklauso. Įveikos Aš apima savivertę, realistiškus įsitikinimus, streso valdymą ir laisvalaikį."
+        },
+        {
+          "id": "C",
+          "text": "Dvasinis Aš (Spiritual Self)",
+          "isCorrect": true,
+          "explanation": "Tai išsiskiriantis atsakymas. Atskiro „Dvasinio Aš\" faktoriaus modelyje nėra – dvasingumas yra trečiosios eilės faktorius, priklausantis Esminiam Aš (Essential Self). Penki antrosios eilės faktoriai: Kūrybinis, Įveikos, Esminis, Socialinis ir Fizinis Aš."
+        },
+        {
+          "id": "D",
+          "text": "Socialinis Aš (Social Self)",
+          "isCorrect": false,
+          "explanation": "Priklauso. Socialinis Aš apima santykių kokybę ir draugystės kūrimo bei palaikymo gebėjimus."
+        }
+      ]
+    },
+    {
+      "id": "Q0102",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Justickio ir Valicko teigimu, situacijoje, kai įtariamasis slepia tiesą, teisės tikslo (tiesos išaiškinimo) ir TJ reikalavimų (asmens psichologinės apsaugos) prieštaravimas yra „gana paviršutiniškas\". Kodėl?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nes nuodugnesnė analizė rodo, kad psichologinis spaudimas palaužia asmens gebėjimą gintis ir įrodinėti savo tiesą, o tai kenkia ir tiesos išaiškinimui – taigi teisės ir TJ tikslai čia iš tikrųjų sutampa",
+          "isCorrect": true,
+          "explanation": "Teisinga. Visapusiškam bylos išnagrinėjimui reikia, kad asmuo būtų pilnas jėgų, pasitikintis ir ryžtingas gintis; spaudimas, nuo kurio TJ siekia apsaugoti, palaužia šį gebėjimą, todėl prieštarauja ir teisės tikslui išaiškinti tiesą, ir TJ tikslui – abu tikslai šiuo atveju sutampa."
+        },
+        {
+          "id": "B",
+          "text": "Nes TJ reikalavimai šioje situacijoje apskritai netaikomi – tiesos slėpimas panaikina asmens teisę į psichologinę apsaugą",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Autoriai neteigia, kad tiesą slepiantis asmuo praranda teisę į apsaugą – jie parodo, kad apsauga ir tiesos išaiškinimas vienas kitam neprieštarauja."
+        },
+        {
+          "id": "C",
+          "text": "Nes tiesos išaiškinimas teisei yra antraeilis tikslas, todėl konfliktas neturi praktinės reikšmės",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tiesos išaiškinimas yra vienas svarbiausių teisės tikslų – prieštaravimo paviršutiniškumas aiškinamas ne tikslo nereikšmingumu, o gilesniu tikslų sutapimu."
+        },
+        {
+          "id": "D",
+          "text": "Nes prieštaravimas išnyksta tik tada, kai įtariamasis savanoriškai prisipažįsta",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Priešingai – rungtyniškumo tyrimai rodo, kad greitas prisipažinimas kaip tik gali palikti daugelį aplinkybių neatskleistų; sutapimas grindžiamas asmens gebėjimu visavertiškai gintis."
+        }
+      ]
+    },
+    {
+      "id": "Q0103",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kodėl, pagal straipsnio autorius, procesinės prievartos priemonių (sulaikymo, kratos) veiksmingo taikymo reikalavimai struktūriškai prieštarauja TJ tikslams, nors šių priemonių tikslas nėra išgąsdinti ar priversti prisipažinti?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nes pareigūnai praktikoje visada viršija įgaliojimus taikydami šias priemones",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Esmė ne pažeidimuose – psichotraumuojantis poveikis išlieka ir net stiprėja nenukrypstamai laikantis įstatymo raidės ir dvasios."
+        },
+        {
+          "id": "B",
+          "text": "Nes įrodymų užtikrinimas reikalauja priemones taikyti kuo anksčiau ir visa apimtimi, o būtent ankstyvas, nuoseklus ir visapusiškas taikymas daro stipriausią psichotraumuojantį poveikį",
+          "isCorrect": true,
+          "explanation": "Teisinga. Priemonių tikslas – užtikrinti įrodymų gavimą ir išsaugojimą, o tam jos turi būti panaudotos laiku ir įgyvendintos visa apimtimi; tačiau kuo anksčiau, nuosekliau ir visapusiškiau jos taikomos, tuo stipresnis psichotraumuojantis poveikis – todėl čia kyla tikras tikslų prieštaravimas, reikalaujantis vertybių „pasvėrimo\"."
+        },
+        {
+          "id": "C",
+          "text": "Nes šios priemonės pagal įstatymą gali būti taikomos tik psichiškai atspariems asmenims",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tokio apribojimo nėra – teisė kaip tik preziumuoja, kad individualūs psichinio atsparumo skirtumai nereikšmingi."
+        },
+        {
+          "id": "D",
+          "text": "Nes TJ reikalauja visiškai uždrausti bet kokią procesinę prievartą",
+          "isCorrect": false,
+          "explanation": "Neteisinga. TJ nereikalauja prievartos uždrausti – autoriai siūlo teisėjui „pasverti\" bylos bei įrodymų svarbą prieš priemonės psichotraumuojantį poveikį."
+        }
+      ]
+    },
+    {
+      "id": "Q0104",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Pagal vieną iš kritikos krypčių, ekonominė teisė TJ keliamą psichotraumuojančio poveikio idėją nagrinėja konkrečiau ir tiksliau negu pati TJ – pavyzdžiui, ji siekia įvertinti, koks psichologinis spaudimas turėtų būti leistinas sunkaus, o koks nesunkaus nusikaltimo atveju.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisinga. Tai trečiosios kritikos grupės (siūlymų, kaip spręsti specifines problemas, stokos) esmė: kritikai nurodo, kad ekonominė teisė racionalios prievartos taikymo ribos klausimą – priklausomai nuo bylos svarbos ir siekio sukelti kuo mažiau žalos – nagrinėja konkrečiau ir tiksliau negu pati TJ."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Būtent toks argumentas pateikiamas straipsnyje kaip kritikų pozicija – kad TJ keliamas problemas kiti mokslai (pvz., ekonominė teisė) jau sprendžia konkrečiau, vertindami leistino spaudimo ribas pagal nusikaltimo sunkumą."
+        }
+      ]
+    },
+    {
+      "id": "Q0105",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Straipsnyje teigiama, kad teisingumo deivė su užrištomis akimis yra „akla\" padidėjusiam pažeidžiamų žmonių jautrumui. Kokią VIENINTELĘ išimtį iš šio „aklumo\" daro teisė?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Teisė atskiria nepilnamečius, kuriems taikomas švelnesnis procesas",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Nors nepilnamečiams realiai taikomos atskiros taisyklės, straipsnio argumente nurodyta kita – su psichikos sutrikimais susijusi – išimtis."
+        },
+        {
+          "id": "B",
+          "text": "Teisė atskiria tik tuos asmenis, kurie dėl sunkių psichikos sutrikimų visiškai negali dalyvauti procesuose ir kuriems numatomos tik medicininio poveikio priemonės; visi kiti laikomi visiškai vienodais",
+          "isCorrect": true,
+          "explanation": "Teisinga. Teisė atskiria tik visiško nedalyvavimo atvejį (sunkūs psichikos sutrikimai, medicininės priemonės), o visų kitų atžvilgiu preziumuoja, kad individualūs skirtumai nereikšmingi – šios klaidingos prezumpcijos kainą moka labiausiai pažeidžiami žmonės."
+        },
+        {
+          "id": "C",
+          "text": "Teisė atskiria asmenis, turinčius aukštąjį teisinį išsilavinimą",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Išsilavinimas straipsnyje minimas kaip vienas pažeidžiamumo veiksnių, į kurį teisė kaip tik neatsižvelgia."
+        },
+        {
+          "id": "D",
+          "text": "Teisė atskiria recidyvistus, kuriems proceso taisyklės griežtesnės",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Recidyvas gali turėti reikšmės bausmei, bet straipsnio argumente vienintelė „aklumo\" išimtis – visiškas negalėjimas dalyvauti procese dėl sunkių psichikos sutrikimų."
+        }
+      ]
+    },
+    {
+      "id": "Q0106",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Pagal terapinės jurisprudencijos literatūrą, laikas areštinėje ar kalėjime niekada negali būti laikomas terapiniu poveikiu pažeidėjui.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tai pernelyg kategoriškas teiginys – smurto artimoje aplinkoje teismų kontekste nurodoma priešingai."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": true,
+          "explanation": "Teisinga. Smurto artimoje aplinkoje teismų kontekste kai kuriais atvejais laikas areštinėje buvo laikomas terapiniu pažeidėjui, nes atkreipdavo jo dėmesį į dalyvavimą savo paties gydyme; tyrimai taip pat rodo, kad laukimas areštinėje yra naudingas atgrasymas daliai pažeidėjų, ypač anksčiau neturėjusių kontakto su justicijos sistema."
+        }
+      ]
+    },
+    {
+      "id": "Q0107",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuris požymis NEBŪDINGAS smurtautojams skirtoms specialiosioms gydymo programoms (offender-specific treatment) smurto artimoje aplinkoje teismuose?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Programa yra kognityvinė-elgesio, orientuota į nuostatų ir elgesio moterų atžvilgiu keitimą",
+          "isCorrect": false,
+          "explanation": "Būdinga. Kaip ir narkotikų teismų gydymas, ši programa yra kognityvinė-elgesio, akcentuojanti nuostatų ir elgesio moterų (ypač konkrečios aukos) atžvilgiu keitimą."
+        },
+        {
+          "id": "B",
+          "text": "Dalyviui garantuojamas konfidencialumas ir įprasta gydymo santykių privilegija",
+          "isCorrect": true,
+          "explanation": "Tai išsiskiriantis atsakymas. Šios programos unikalios būtent tuo, kad konfidencialumo pažado NĖRA ir kaltinamasis neturi „privilegijos\", suteikiamos kitiems psichikos sveikatos paslaugų gavėjams – gydymo teikėjas privalo reguliariai teikti informaciją teismui."
+        },
+        {
+          "id": "C",
+          "text": "Teismas stebi pažangą per specialius probacijos pareigūnus, tiesiogiai bendraujančius su programos konsultantais",
+          "isCorrect": false,
+          "explanation": "Būdinga. Teismas stebi kaltinamojo pažangą gydymo programoje per specialius probacijos pareigūnus, palaikančius tiesioginį ryšį su gydymą vedančiais konsultantais."
+        },
+        {
+          "id": "D",
+          "text": "Programa dažnai vykdoma ar prižiūrima vietos smurtą patyrusių moterų prieglaudos, bet kitoje vietoje, kad aukos ir pažeidėjai nesusitiktų",
+          "isCorrect": false,
+          "explanation": "Būdinga. Programą dažnai siūlo ar prižiūri vietos prieglauda, tačiau kitoje vietoje, kad pažeidėjai ir aukos nebūtų priversti susitikti nei tyčia, nei atsitiktinai."
+        }
+      ]
+    },
+    {
+      "id": "Q0108",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Browardo apygardos sunkių nusikaltimų psichikos sveikatos teismo tyrime mažumų atstovai buvo per mažai atstovaujami, o tai leidžia manyti, kad jie dažniau siunčiami į kalėjimą nei į gydymą.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisinga. Tai kontraintuityvus radinys: nors JAV plačiai kalbama apie mažumų PER DIDELĮ atstovavimą baudžiamojoje justicijoje apskritai, sunkių nusikaltimų psichikos sveikatos teisme mažumos buvo atstovaujamos per mažai – tai rodo, kad jos veikiau patenka į kalėjimą nei į gydymą; nežinoma, ar tai savanoriškas pasirinkimas, ar teisėjai jų ten nenukreipia."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tyrimo duomenys būtent tokie – mažumų nepakankamas atstovavimas terapiniame teisme yra subtilus signalas apie galimą nelygybę prieigos prie gydymo (o ne bausmės) lygmenyje."
+        }
+      ]
+    },
+    {
+      "id": "Q0109",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kodėl Anoniminių alkoholikų (AA) tipo modelis laikomas mažiau tinkamu moterims, išgyvenusioms traumą?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nes traumos gijimas reikalauja susigrąžinti savo galią (įgalinimo), o AA modelis reikalauja atiduoti savo galią aukštesnei jėgai",
+          "isCorrect": true,
+          "explanation": "Teisinga. Čia esminis konceptualus konfliktas: traumą išgyvenusių moterų gijimas grindžiamas galios susigrąžinimu ir įgalinimu, o AA modelio pamatas – savo galios perdavimas aukštesnei būtybei; šios dvi logikos prieštarauja viena kitai."
+        },
+        {
+          "id": "B",
+          "text": "Nes AA grupėse draudžiama dalyvauti moterims",
+          "isCorrect": false,
+          "explanation": "Neteisinga. AA grupės atviros visiems – problema ne prieinamume, o modelio filosofijos nesuderinamume su traumos gijimo logika."
+        },
+        {
+          "id": "C",
+          "text": "Nes AA modelis reikalauja visiško anonimiškumo, o teismai reikalauja viešumo",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Anonimiškumo ir teismo priežiūros įtampa egzistuoja, bet ne ji nurodoma kaip priežastis, kodėl modelis netinka traumą patyrusioms moterims."
+        },
+        {
+          "id": "D",
+          "text": "Nes moterims veiksmingas tik kontroliuojamo vartojimo metodas",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Kontroliuojamas vartojimas minimas kaip kai kurių teismų bandomas kontroversiškas metodas apskritai, o ne kaip vienintelis moterims tinkamas kelias."
+        }
+      ]
+    },
+    {
+      "id": "Q0110",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Pagal Braithwaite „sankcijų piramidę\", atkuriamosios praktikos veiksmingos tik tada, kai pažeidėjas atitinka tam tikrus kriterijus. Kuris teiginys tiksliausiai apibūdina šią poziciją?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Atkuriamosios praktikos tinka visiems pažeidėjams be išimties, o sankcijos apskritai atmestinos",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tai dažna klaidinga RJ interpretacija – Braithwaite kaip tik pripažįsta sankcijų būtinybę tam tikrais atvejais."
+        },
+        {
+          "id": "B",
+          "text": "Praktikos taikytinos, kai pažeidėjas yra kompetentingas dalyvauti, prisiima atsakomybę, jaučia sąžinės graužatį ir yra racionalus; neatitinkant šių kriterijų, sankcijos atgrasymo ir izoliavimo tikslais nėra atmetamos",
+          "isCorrect": true,
+          "explanation": "Teisinga. Braithwaite sankcijų piramidė palaiko atkuriamąsias praktikas, kai žalą padaręs asmuo atitinka visus keturis kriterijus (kompetencija, atsakomybės prisiėmimas, sąžinės graužaties jausmas, racionalumas), tačiau neneigia sankcijų (pvz., baudos, suspendavimo) būtinybės atgrasymui ir izoliavimui, kai kriterijai netenkinami."
+        },
+        {
+          "id": "C",
+          "text": "Praktikos taikytinos tik nepilnamečiams ir tik už pirmą nusižengimą",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Piramidės kriterijai susiję su pažeidėjo būsena ir nuostatomis (kompetencija, atsakomybe, atgaila, racionalumu), o ne su amžiumi ar nusižengimų skaičiumi."
+        },
+        {
+          "id": "D",
+          "text": "Praktikos taikytinos tik tada, kai auka iš anksto pažada atleisti",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Aukos atleidimas nėra taikymo sąlyga – priešingai, spaudimas aukai atleisti laikomas nepriimtinu RJ filosofijos pažeidimu."
+        }
+      ]
+    },
+    {
+      "id": "Q0111",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuris veiksnys NEPRIKLAUSO literatūroje įvardytiems kritiniams teigiamų atkuriamojo teisingumo rezultatų veiksniams?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesioginis aukos ir pažeidėjo susitikimas akis į akį",
+          "isCorrect": false,
+          "explanation": "Priklauso. Gavrielides (2016) nurodo susitikimą akis į akį kaip vieną kritinių teigiamų rezultatų veiksnių; reikšminga ir tai, kad meta-analizėse pasitenkinimą rodę tyrimai apėmė būtent tiesiogines, savanoriškas konferencijas."
+        },
+        {
+          "id": "B",
+          "text": "Fasilitatoriaus rengiamas išankstinis (premediacinis) susitikimas dalyviams parengti",
+          "isCorrect": false,
+          "explanation": "Priklauso. Wilson ir kolegos (2017) išankstinį parengiamąjį susitikimą įvardija kaip svarbų teigiamų rezultatų veiksnį; Willis papildomai rekomenduoja jį naudoti dalyvių saviraiškos galimybėms išlyginti."
+        },
+        {
+          "id": "C",
+          "text": "Neprievartinė (noncoercive) aplinka aplink intervencijos procesą",
+          "isCorrect": false,
+          "explanation": "Priklauso. Bonta ir kolegos (2006) pabrėžia neprievartinę aplinką kaip kritinį veiksnį – prievarta griauna patį atkuriamojo proceso pagrindą."
+        },
+        {
+          "id": "D",
+          "text": "Privalomas teisėjo dalyvavimas ir jo galutinis žodis tvirtinant susitarimą",
+          "isCorrect": true,
+          "explanation": "Tai išsiskiriantis atsakymas. Toks veiksnys literatūroje neįvardytas – priešingai, RJ esmė yra sprendimų ko-konstravimas pačių dalyvių, o ne teisėjo galutinis žodis; kritiniai veiksniai yra susitikimas akis į akį, premediacinis pasirengimas ir neprievartinė aplinka."
+        }
+      ]
+    },
+    {
+      "id": "Q0112",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Hugo Münsterbergo knyga „Liudytojo vieta“ (1908) sulaukė garsios satyrinės kritikos iš teisininkų pusės. Kas 1909 m. paskelbė šią kritiką, išjuokiančią Münsterbergo teiginius apie psichologijos pranašumą prieš teisę?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hans Gross",
+          "isCorrect": false,
+          "explanation": "Neteisinga. H. Gross buvo kriminalistikos pradininkas Europoje ir pats rėmė psichologijos taikymą teisėje, o ne kritikavo Münsterbergą."
+        },
+        {
+          "id": "B",
+          "text": "John Henry Wigmore",
+          "isCorrect": true,
+          "explanation": "Teisinga. Įrodymų teisės autoritetas J. H. Wigmore 1909 m. paskelbė satyrinį straipsnį, kuriame fiktyviame teismo procese „apkaltino“ Münsterbergą perdėtais teiginiais apie psichologijos pasiekimus – ši kritika ilgam pristabdė psichologijos skverbimąsi į teismus."
+        },
+        {
+          "id": "C",
+          "text": "Alfred Binet",
+          "isCorrect": false,
+          "explanation": "Neteisinga. A. Binet buvo prancūzų psichologas, tyrinėjęs įtaigumą ir intelektą, jis Münsterbergo satyriškai nekritikavo."
+        },
+        {
+          "id": "D",
+          "text": "William Stern",
+          "isCorrect": false,
+          "explanation": "Neteisinga. W. Stern buvo vokiečių psichologas, pats atlikęs liudytojų parodymų patikimumo eksperimentus, taigi priklausė tai pačiai stovyklai kaip Münsterbergas."
+        }
+      ]
+    },
+    {
+      "id": "Q0113",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Steller ir Koehnken (1989) parodymų turinio kriterijų analizėje (CBCA) realybės požymiai suskirstyti į kategorijas. Kuriai kategorijai priskiriamos „spontaniškos pataisos“ ir „abejojimas savo paties parodymais“?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bendrosioms charakteristikoms",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Bendrosioms charakteristikoms priskiriami loginis nuoseklumas, nestruktūruotas pasakojimas ir detalių gausa."
+        },
+        {
+          "id": "B",
+          "text": "Specifiniam turiniui",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Specifiniam turiniui priskiriami konteksto įterpimas, sąveikų aprašymai, pokalbių atpasakojimas ir panašūs požymiai."
+        },
+        {
+          "id": "C",
+          "text": "Su motyvacija susijusiems turinio aspektams",
+          "isCorrect": true,
+          "explanation": "Teisinga. Spontaniškos pataisos, prisipažinimas neprisimenant, abejojimas savo parodymais, savęs nuvertinimas ir kaltininko atleidimas priskiriami motyvaciniams požymiams – meluojantysis paprastai vengia tokio elgesio, nes mano, kad tai mažina jo įtikinamumą."
+        },
+        {
+          "id": "D",
+          "text": "Nusikaltimui būdingiems elementams",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Šiai kategorijai priskiriamos tik nusikaltimui charakteringos detalės, atitinkančios žinomus tokio tipo nusikaltimų dėsningumus."
+        }
+      ]
+    },
+    {
+      "id": "Q0114",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Byloje Jenkins v. United States (1962) JAV federalinis apeliacinis teismas pripažino, kad tinkamą kvalifikaciją turintys psichologai gali teikti ekspertines išvadas dėl psichikos sutrikimų net ir neturėdami medicininio išsilavinimo.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": true,
+          "explanation": "Teisingai. Ši byla laikoma lūžio tašku – teismas nusprendė, kad eksperto kompetenciją lemia žinios ir patirtis, o ne formalus medicininis diplomas, ir taip atvėrė psichologams kelią į ekspertinę veiklą teismuose."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": false,
+          "explanation": "Neteisingai. Būtent tokia ir buvo šios bylos esmė – psichologų, kaip savarankiškų ekspertų psichikos sutrikimų klausimais, pripažinimas teisme."
+        }
+      ]
+    },
+    {
+      "id": "Q0115",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Iš kurios teisės srities istoriškai kilo terapinės jurisprudencijos kryptis, kol vėliau buvo išplėsta į kitas teisės šakas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Iš baudžiamosios teisės",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Nors vėliau TJ plačiai taikoma baudžiamajame procese, jos ištakos yra kitur."
+        },
+        {
+          "id": "B",
+          "text": "Iš psichikos sveikatos teisės",
+          "isCorrect": true,
+          "explanation": "Teisinga. D. Wexleris ir B. Winickas TJ idėjas pirmiausia plėtojo analizuodami psichikos sveikatos teisę – priverstinės hospitalizacijos, nepakaltinamumo ir gydymo reguliavimo klausimus – ir tik vėliau koncepcija išplito į kitas teisės sritis."
+        },
+        {
+          "id": "C",
+          "text": "Iš šeimos teisės",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Šeimos teisė yra viena iš sričių, į kurias TJ buvo perkelta vėliau, bet ne jos lopšys."
+        },
+        {
+          "id": "D",
+          "text": "Iš ekonominės teisės analizės",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Ekonominė teisės analizė yra atskira, su TJ netgi konkuruojanti kryptis, o ne jos kilmės šaltinis."
+        }
+      ]
+    },
+    {
+      "id": "Q0116",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuris iš išvardytų teismų NĖRA priskiriamas probleminių sprendimų teismams (problem-solving courts), kurių veikla grindžiama terapinės jurisprudencijos principais?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Narkotikų teismas (drug court)",
+          "isCorrect": false,
+          "explanation": "Neteisinga – narkotikų teismai yra pirmasis ir žinomiausias probleminių sprendimų teismų pavyzdys, atsiradęs JAV 1989 m."
+        },
+        {
+          "id": "B",
+          "text": "Psichikos sveikatos teismas",
+          "isCorrect": false,
+          "explanation": "Neteisinga – psichikos sveikatos teismai yra klasikinis probleminių sprendimų teismų tipas, nukreipiantis kaltinamuosius į gydymą vietoj įkalinimo."
+        },
+        {
+          "id": "C",
+          "text": "Komercinis arbitražo teismas",
+          "isCorrect": true,
+          "explanation": "Teisingai – tai išskirtinis variantas. Komercinis arbitražas yra alternatyvus verslo ginčų sprendimo būdas, neturintis nieko bendra su terapinės jurisprudencijos principais grindžiamais probleminių sprendimų teismais."
+        },
+        {
+          "id": "D",
+          "text": "Smurto artimoje aplinkoje teismas",
+          "isCorrect": false,
+          "explanation": "Neteisinga – specializuoti smurto artimoje aplinkoje teismai priskiriami probleminių sprendimų teismams, derinantiems aukos apsaugą ir smurtautojo gydymą."
+        }
+      ]
+    },
+    {
+      "id": "Q0117",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Pagal Johno Braithwaite'o teoriją bet kokia gėdijimo forma didina pakartotinio nusikalstamumo riziką, todėl atkuriamajame teisingume gėdos jausmo reikia apskritai vengti.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": false,
+          "explanation": "Neteisingai. Braithwaite'as gėdijimo neatmeta – jis skiria dvi jo formas, kurių poveikis recidyvui yra priešingas."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": true,
+          "explanation": "Teisingai. Braithwaite'as skiria stigmatizuojantį gėdijimą, kuris atstumia pažeidėją ir didina recidyvą, ir reintegracinį gėdijimą, kai smerkiamas poelgis, bet ne asmuo, o pažeidėjui paliekamas kelias grįžti į bendruomenę – pastarasis recidyvą mažina."
+        }
+      ]
+    },
+    {
+      "id": "Q0118",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Bondo ir DePaulo (2006) metaanalizė, apibendrinusi šimtus melo atpažinimo tyrimų, nustatė vidutinį žmonių gebėjimą atskirti melą nuo tiesos. Koks šis vidutinis tikslumas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Apie 47 % – žmonės meluoja atpažįsta prasčiau nei atsitiktinai spėdami",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Vidutinis rezultatas yra šiek tiek geresnis už atsitiktinį spėjimą, o ne blogesnis."
+        },
+        {
+          "id": "B",
+          "text": "Apie 54 % – vos geriau nei atsitiktinis spėjimas",
+          "isCorrect": true,
+          "explanation": "Teisinga. Metaanalizės duomenimis, vidutinis melo atpažinimo tikslumas siekia apie 54 %, t. y. tik keliais procentiniais punktais viršija 50 % atsitiktinio spėjimo ribą – tai rodo, kad žmonės, įskaitant profesionalus, melą atpažįsta prastai."
+        },
+        {
+          "id": "C",
+          "text": "Apie 75 % – dauguma melagių demaskuojami",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Toks tikslumas gerokai viršija realius tyrimų rezultatus."
+        },
+        {
+          "id": "D",
+          "text": "Apie 89 % – melo atpažinimas yra beveik patikimas",
+          "isCorrect": false,
+          "explanation": "Neteisinga. Tokio aukšto tikslumo nepasiekia net specialiai apmokyti profesionalai – tyrimai rodo kur kas kuklesnius rezultatus."
+        }
+      ]
+    },
+    {
+      "id": "Q0119",
+      "category": "main_content",
+      "type": "odd_one_out",
+      "question": "Kuris iš išvardytų požymių NĖRA Steller ir Koehnken (1989) parodymų turinio kriterijų analizės (CBCA) realybės požymis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Loginis pasakojimo nuoseklumas",
+          "isCorrect": false,
+          "explanation": "Neteisinga – loginis nuoseklumas yra vienas iš bendrųjų CBCA požymių."
+        },
+        {
+          "id": "B",
+          "text": "Nestruktūruotas pasakojimo pateikimas",
+          "isCorrect": false,
+          "explanation": "Neteisinga – nestruktūruotas, nenuosekliai dėstomas, bet logiškas pasakojimas laikomas tikro išgyvenimo požymiu."
+        },
+        {
+          "id": "C",
+          "text": "Akių kontakto vengimas pasakojant",
+          "isCorrect": true,
+          "explanation": "Teisingai – tai išskirtinis variantas. CBCA analizuoja tik parodymų TURINĮ, todėl neverbaliniai požymiai, tokie kaip akių kontaktas, į realybės kriterijų sąrašą apskritai neįtraukiami."
+        },
+        {
+          "id": "D",
+          "text": "Pokalbių atpasakojimas",
+          "isCorrect": false,
+          "explanation": "Neteisinga – pokalbių atkūrimas (kas ką pasakė) yra specifinio turinio realybės požymis."
+        }
+      ]
+    },
+    {
+      "id": "Q0120",
+      "category": "main_content",
+      "type": "multiple_choice",
+      "question": "Kuriais metais Davidas Wexleris pirmą kartą pavartojo terminą „terapinė jurisprudencija“ (therapeutic jurisprudence)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1969 m.",
+          "isCorrect": false,
+          "explanation": "Neteisinga. 1969 m. siejami su Amerikos psichologijos ir teisės draugijos įkūrimu, o ne su TJ termino atsiradimu."
+        },
+        {
+          "id": "B",
+          "text": "1987 m.",
+          "isCorrect": true,
+          "explanation": "Teisinga. Terminą D. Wexleris pirmą kartą pavartojo 1987 m. pranešime JAV Nacionaliniam psichikos sveikatos institutui, o vėliau kartu su B. Winicku kryptį išplėtojo knygose ir straipsniuose."
+        },
+        {
+          "id": "C",
+          "text": "1990 m.",
+          "isCorrect": false,
+          "explanation": "Neteisinga. 1990 m. pasirodė viena pirmųjų TJ knygų, tačiau pats terminas buvo pavartotas anksčiau."
+        },
+        {
+          "id": "D",
+          "text": "2001 m.",
+          "isCorrect": false,
+          "explanation": "Neteisinga. 2001 m. APA pripažino teisės psichologiją kaip specializaciją – tai kitas įvykis, nesusijęs su TJ termino atsiradimu."
+        }
+      ]
+    },
+    {
+      "id": "Q0121",
+      "category": "main_content",
+      "type": "true_false",
+      "question": "Tomo Tylerio procedūrinio teisingumo tyrimai parodė, kad žmonių pasitenkinimą teisiniu procesu ir norą paklusti teisei labiau lemia galutinis bylos rezultatas, o ne tai, kaip sąžiningai ir pagarbiai su jais buvo elgiamasi proceso metu.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiesa",
+          "isCorrect": false,
+          "explanation": "Neteisingai. Tylerio tyrimų išvada yra priešinga – proceso kokybės suvokimas yra svarbesnis veiksnys nei pats rezultatas."
+        },
+        {
+          "id": "B",
+          "text": "Netiesa",
+          "isCorrect": true,
+          "explanation": "Teisingai. Tylerio procedūrinio teisingumo tyrimai rodo, kad net pralaimėję bylą žmonės procesą vertina palankiai ir labiau linkę paklusti teisei, jei jaučiasi išklausyti, gerbiami ir mato, kad sprendimas priimtas nešališkai – proceso sąžiningumo suvokimas nusveria rezultatą."
+        }
+      ]
+    }
+  ]
+}
