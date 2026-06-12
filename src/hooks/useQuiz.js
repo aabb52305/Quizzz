@@ -13,14 +13,14 @@ function shuffle(arr) {
 export function useQuiz() {
   const [questions, setQuestions] = useState([]);
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [answers, setAnswers] = useState({}); // { [questionId]: optionId }
-  const [phase, setPhase] = useState('loading'); // loading | quiz | results
+  const [answers, setAnswers] = useState({});
+  const [phase, setPhase] = useState('loading');
   const [transitioning, setTransitioning] = useState(false);
 
   const init = useCallback(async () => {
     setPhase('loading');
-    const raw = await loadQuestions();
-    setQuestions(shuffle(raw));
+    const { realQuestions, funQuestions } = await loadQuestions();
+    setQuestions(shuffle([...realQuestions, ...funQuestions]));
     setCurrentIndex(0);
     setAnswers({});
     setPhase('quiz');
@@ -70,14 +70,17 @@ export function useQuiz() {
     init();
   }
 
-  const mistakes = questions.filter(q => {
+  // Scoring and review only consider quiz_real questions
+  const realQuestionsInSession = questions.filter(q => q._source === 'real');
+
+  const mistakes = realQuestionsInSession.filter(q => {
     const chosen = answers[q.id];
     if (!chosen) return false;
     const opt = q.options.find(o => o.id === chosen);
     return opt && !opt.isCorrect;
   });
 
-  const correctCount = questions.filter(q => {
+  const correctCount = realQuestionsInSession.filter(q => {
     const chosen = answers[q.id];
     if (!chosen) return false;
     const opt = q.options.find(o => o.id === chosen);
@@ -97,6 +100,7 @@ export function useQuiz() {
     answers,
     mistakes,
     correctCount,
+    realQuestionsInSession,
     selectAnswer,
     next,
     prev,
